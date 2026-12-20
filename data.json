@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:01:56.607818+00:00",
+ "updated": "2026-12-20T08:13:53.441867+00:00",
  "status": {
   "Binance": {
    "ok": false,
@@ -467,12 +467,6 @@
    "volume": 277824.860643
   },
   {
-   "title": "Base FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/base-fdv-above-one-day-after-launch",
-   "end": "2028-01-01T05:00:00Z",
-   "volume": 977603.383087
-  },
-  {
    "title": "Apyx FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/apyx-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
@@ -555,10 +549,52 @@
    "url": "https://polymarket.com/event/3jane-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
    "volume": 34499.381763
+  },
+  {
+   "title": "Base FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/base-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 977603.383087
   }
  ],
  "raises": [],
  "onchain": [
+  {
+   "chain": "solana",
+   "address": "218CeqjzrL5ZnAn8xk3PXn97U4TxjX9VRTNTttLUBAGS",
+   "description": "",
+   "url": "https://dexscreener.com/solana/218ceqjzrl5znan8xk3pxn97u4txjx9vrtntttlubags",
+   "links": []
+  },
+  {
+   "chain": "robinhood",
+   "address": "0x5fd0489393f1219c36d24dF9452a1016B03919Ed",
+   "description": "PRISM is a wallet for Robinhood Chain that simulates every send, swap and approval before you sign. Includes a safety Lab, an AI desk, a bridge guide and a beta",
+   "url": "https://dexscreener.com/robinhood/0x5fd0489393f1219c36d24df9452a1016b03919ed",
+   "links": [
+    "https://prismprotocol.tech/",
+    "https://x.com/prismprotocolhq"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "J8uRuSN8gYnTuBx68LwzWnRxmUhJcTZoQV4z3fzmRzfZ",
+   "description": "",
+   "url": "https://dexscreener.com/solana/j8urusn8gyntubx68lwzwnrxmuhjctzoqv4z3fzmrzfz",
+   "links": [
+    "https://x.com/stevewilldoit"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "5LZvvDPCxCVDnXg7jMAFM9uAjNErZWcZmyRowL6bpump",
+   "description": "",
+   "url": "https://dexscreener.com/solana/5lzvvdpcxcvdnxg7jmafm9uajnerzwczmyrowl6bpump",
+   "links": [
+    "https://declaude.fun",
+    "https://x.com/DeclaudeMeme"
+   ]
+  },
   {
    "chain": "solana",
    "address": "35CfVPvjGSrYv4WRApTRFjSRznvpZwFCMNLuowGfpump",
@@ -811,48 +847,6 @@
    "links": [
     "https://autozone.meme/",
     "https://x.com/search?q=autozone&src=typed_query&f=top"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "Ap4SBybBkkGmFsSJef2CLyq9CGbCQHiHRQTXXoT4ETCH",
-   "description": "",
-   "url": "https://dexscreener.com/solana/ap4sbybbkkgmfssjef2clyq9cgbcqhihrqtxxot4etch",
-   "links": [
-    "https://etchy.fun/rune/Ap4SBybBkkGmFsSJef2CLyq9CGbCQHiHRQTXXoT4ETCH",
-    "https://x.com/Lolcatpf"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "G4GfEaAMwGcmbfeaYxTGQCJLCy4WxFfLTMdXh6ieZUNE",
-   "description": "The first launchpad for Zero EVM, built for Solana speed.\nBuilt on Zero EVM by @LayerZero_Core",
-   "url": "https://dexscreener.com/solana/g4gfeaamwgcmbfeayxtgqcjlcy4wxffltmdxh6iezune",
-   "links": [
-    "https://zunes.fun/",
-    "https://zunes.fun/docs",
-    "https://x.com/zunesdotfun"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn",
-   "description": "LIVE on Pumpfun 24/7 pushing $DOGEMAS with the goal of reaching millions.\n\nI'll be using creator fees to market the coin through X promotions, paid ads and othe",
-   "url": "https://dexscreener.com/solana/dogemasghwnxeez1dzzy9v7dm5eqs5dfyb1ipzrjxdgn",
-   "links": [
-    "https://dogemas.live/",
-    "https://x.com/PumpFun711/status/2134481064898789874",
-    "https://t.me/Dogemas_Solana"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "76m1xzM2osoTsSLHV9gJz9NRHtwneG56iguEJerqpump",
-   "description": "",
-   "url": "https://dexscreener.com/solana/76m1xzm2osotsslhv9gjz9nrhtwneg56iguejerqpump",
-   "links": [
-    "https://stevetheminecraftdev.fun",
-    "https://x.com/MNCFTSteve/status/2134478719846900067?a=gV79mzkAiNn5MFkoXvk&s=20"
    ]
   }
  ]
