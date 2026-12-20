@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pre-Launch Coin Tracker</title>
+<style>
+:root{--bg:#0b0f17;--card:#121826;--line:#223049;--txt:#e6ecf5;--mut:#8a98b3;--acc:#4ade80;--warn:#fbbf24;--bad:#f87171;--blue:#60a5fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+header{padding:22px 16px 10px;max-width:1000px;margin:0 auto}
+h1{margin:0;font-size:24px}
+.sub{color:var(--mut);font-size:13px;margin-top:4px}
+.risk{max-width:1000px;margin:10px auto 0;padding:10px 14px;border:1px solid #5b4a14;background:#221c0a;color:#f3d98b;border-radius:10px;font-size:13px}
+main{max-width:1000px;margin:0 auto;padding:0 16px 40px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:16px 0 10px}
+.tab{background:var(--card);border:1px solid var(--line);color:var(--txt);padding:8px 14px;border-radius:999px;cursor:pointer;font-size:14px}
+.tab.on{background:var(--acc);color:#05200f;border-color:var(--acc);font-weight:600}
+input[type=search]{flex:1;min-width:160px;background:var(--card);border:1px solid var(--line);color:var(--txt);padding:9px 12px;border-radius:10px;font-size:14px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.chip{background:transparent;border:1px solid var(--line);color:var(--mut);padding:4px 10px;border-radius:999px;cursor:pointer;font-size:12px}
+.chip.on{color:var(--txt);border-color:var(--acc)}
+.row{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;display:flex;gap:12px;justify-content:space-between;align-items:flex-start}
+.row .t{font-weight:600;word-break:break-word}
+.meta{color:var(--mut);font-size:12px;margin-top:4px;display:flex;gap:8px;flex-wrap:wrap}
+.badge{font-size:11px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--mut);white-space:nowrap}
+.b-premarket{color:#05200f;background:var(--acc);border-color:var(--acc);font-weight:700}
+.b-airdrop{color:var(--warn);border-color:#5b4a14}
+.b-listing{color:var(--blue);border-color:#1e3a5f}
+.b-new{color:#fff;background:#e11d48;border-color:#e11d48;font-weight:700}
+.b-ex{color:var(--txt)}
+.right{text-align:right;flex:none}
+.empty{color:var(--mut);padding:24px;text-align:center;border:1px dashed var(--line);border-radius:12px}
+.status{margin-top:26px;color:var(--mut);font-size:12px}
+.status span{display:inline-block;margin:2px 10px 2px 0}
+.ok{color:var(--acc)}.fail{color:var(--bad)}
+footer{max-width:1000px;margin:0 auto;padding:0 16px 40px;color:var(--mut);font-size:12px}
+@media (max-width:560px){.row{flex-direction:column}.right{text-align:left}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Pre-Launch Coin Tracker</h1>
+  <div class="sub" id="updated">Loading...</div>
+</header>
+<div class="risk">Ye sirf information hai, financial advice nahi. Pre-launch aur naye tokens mein poora paisa zero hone ka risk hota hai. Kuch bhi lene se pehle khud research karo (unlock schedule, top holders, liquidity).</div>
+<main>
+  <div class="bar" id="tabs"></div>
+  <div class="bar"><input type="search" id="q" placeholder="Search coin / ticker / exchange..."></div>
+  <div class="chips" id="chips"></div>
+  <div id="list"></div>
+  <div class="status" id="status"></div>
+</main>
+<footer>Data public APIs se roz auto-update hota hai: exchange announcements, DefiLlama raises, Polymarket, DexScreener. Koi source fail ho to niche uska status dikhta hai.</footer>
+
+<script>
+var TABS=[
+ {id:"listings",label:"Listings & Pre-market"},
+ {id:"polymarket",label:"Pre-launch markets"},
+ {id:"raises",label:"New funding"},
+ {id:"onchain",label:"On-chain new (high risk)"}
+];
+var CATS=[["all","All"],["premarket","Pre-market"],["airdrop","Airdrop / Launchpool"],["listing","Listings"],["futures","Futures"],["other","Other"]];
+var D=null, tab="listings", cat="all", q="";
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function safeUrl(u){return /^https?:\/\//i.test(u||"")?u:"#"}
+function fmtDate(s){if(!s)return"";var d=new Date(s);if(isNaN(d))return"";return d.toLocaleString(undefined,{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"})}
+function short(a){a=a||"";return a.length>14?a.slice(0,6)+"..."+a.slice(-4):a}
+function badge(cls,t){return '<span class="badge '+cls+'">'+esc(t)+'</span>'}
+
+function renderTabs(){
+  var h="";TABS.forEach(function(t){var n=(D[t.id]||[]).length;
+    h+='<button class="tab'+(t.id===tab?' on':'')+'" data-t="'+t.id+'">'+esc(t.label)+' ('+n+')</button>'});
+  document.getElementById("tabs").innerHTML=h;
+  [].forEach.call(document.querySelectorAll(".tab"),function(b){b.onclick=function(){tab=b.dataset.t;render()}});
+}
+function renderChips(){
+  var el=document.getElementById("chips");
+  if(tab!=="listings"){el.innerHTML="";return}
+  el.innerHTML=CATS.map(function(c){return '<button class="chip'+(c[0]===cat?' on':'')+'" data-c="'+c[0]+'">'+c[1]+'</button>'}).join("");
+  [].forEach.call(el.querySelectorAll(".chip"),function(b){b.onclick=function(){cat=b.dataset.c;render()}});
+}
+function match(txt){return !q||txt.toLowerCase().indexOf(q)>-1}
+
+function rowListing(x){
+  return '<div class="row"><div><div class="t"><a href="'+esc(safeUrl(x.url))+'" target="_blank" rel="noopener">'+esc(x.title)+'</a></div>'+
+  '<div class="meta">'+(x.tickers||[]).map(function(t){return badge("",t)}).join("")+'</div></div>'+
+  '<div class="right">'+(x.new?badge("b-new","NEW")+" ":"")+badge("b-"+x.category,x.category)+" "+badge("b-ex",x.exchange)+'<div class="meta" style="justify-content:flex-end">'+esc(fmtDate(x.date))+'</div></div></div>';
+}
+function rowPoly(x){
+  var vol=x.volume?"Vol $"+Math.round(Number(x.volume)).toLocaleString():"";
+  return '<div class="row"><div><div class="t"><a href="'+esc(safeUrl(x.url))+'" target="_blank" rel="noopener">'+esc(x.title)+'</a></div>'+
+  '<div class="meta">Market expectation (FDV) on Polymarket</div></div><div class="right">'+badge("b-premarket","expectation")+'<div class="meta" style="justify-content:flex-end">'+esc(vol)+(x.end?" | ends "+esc(fmtDate(x.end)):"")+'</div></div></div>';
+}
+function rowRaise(x){
+  var amt=x.amount_m?("$"+x.amount_m+"M"):"n/a";
+  return '<div class="row"><div><div class="t">'+(x.url?'<a href="'+esc(safeUrl(x.url))+'" target="_blank" rel="noopener">'+esc(x.name)+'</a>':esc(x.name))+'</div>'+
+  '<div class="meta">'+esc(x.sector||"")+(x.leads&&x.leads.length?" | Lead: "+esc(x.leads.slice(0,3).join(", ")):"")+(x.chains&&x.chains.length?" | "+esc(x.chains.slice(0,3).join(", ")):"")+'</div></div>'+
+  '<div class="right">'+badge("b-listing",x.round||"round")+" "+badge("",amt)+'<div class="meta" style="justify-content:flex-end">'+esc(fmtDate(x.date))+'</div></div></div>';
+}
+function rowChain(x){
+  return '<div class="row"><div><div class="t"><a href="'+esc(safeUrl(x.url))+'" target="_blank" rel="noopener">'+esc(short(x.address))+'</a></div>'+
+  '<div class="meta">'+esc(x.description||"No description")+'</div></div><div class="right">'+badge("",x.chain)+" "+badge("b-new","rug risk")+'</div></div>';
+}
+
+function render(){
+  renderTabs();renderChips();
+  var items=D[tab]||[],html="",n=0;
+  items.forEach(function(x){
+    var txt=JSON.stringify(x);
+    if(!match(txt))return;
+    if(tab==="listings"&&cat!=="all"&&x.category!==cat)return;
+    n++;
+    html+= tab==="listings"?rowListing(x): tab==="polymarket"?rowPoly(x): tab==="raises"?rowRaise(x): rowChain(x);
+  });
+  if(tab==="listings"){ // pre-market first
+    var pre="",rest="";
+    items.forEach(function(x){
+      if(!match(JSON.stringify(x))||(cat!=="all"&&x.category!==cat))return;
+      var h=rowListing(x);if(x.category==="premarket"||x.new)pre+=h;else rest+=h;
+    });
+    html=pre+rest;
+  }
+  document.getElementById("list").innerHTML=html||'<div class="empty">Kuch nahi mila. Is source ka data abhi khaali hai ya filter zyada tight hai.</div>';
+  var st=D.status||{};
+  document.getElementById("status").innerHTML="Sources: "+Object.keys(st).map(function(k){
+    var s=st[k];return '<span class="'+(s.ok?'ok':'fail')+'" title="'+esc(s.error||"")+'">'+esc(k)+': '+(s.ok?s.count+" items":"fail")+'</span>'}).join("");
+}
+
+document.getElementById("q").oninput=function(e){q=e.target.value.trim().toLowerCase();render()};
+fetch("data.json?t="+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){
+  D=d;
+  var u=new Date(d.updated);
+  document.getElementById("updated").textContent="Last updated: "+(isNaN(u)?d.updated:u.toLocaleString())+" | roz auto-update";
+  render();
+}).catch(function(e){
+  document.getElementById("updated").textContent="data.json load nahi hua ("+e.message+"). Site ko GitHub Pages ya local server se kholo, seedha file se nahi.";
+});
+</script>
+</body>
+</html>
