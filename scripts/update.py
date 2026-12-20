@@ -17,7 +17,7 @@ from datetime import datetime, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data.json")
 UA = {
-    "User-Agent": "Mozilla/5.0 (compatible; prelaunch-tracker/1.0)",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
     "Accept": "application/json",
 }
 
@@ -29,6 +29,17 @@ def get(url, data=None, headers=None, timeout=25):
     req = urllib.request.Request(url, data=data, headers=h)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read().decode("utf-8"))
+
+
+def first_ok(attempts):
+    """Try several (url, headers) options in order; return the first JSON that works."""
+    last = None
+    for url, headers in attempts:
+        try:
+            return get(url, headers=headers)
+        except Exception as ex:  # noqa: BLE001
+            last = ex
+    raise last
 
 
 def iso(ts_ms=None, ts_s=None):
@@ -43,9 +54,10 @@ def classify(title):
     t = title.lower()
     if "pre-market" in t or "premarket" in t:
         return "premarket"
-    if any(k in t for k in ("airdrop", "launchpool", "launchpad", "megadrop", "hodler", "alpha", "wallet tge", "tge")):
+    if any(k in t for k in ("airdrop", "launchpool", "launchpad", "megadrop", "hodler", "wallet tge", "tge")):
         return "airdrop"
-    if "seed tag" in t or "innovation zone" in t:
+    if ("world premiere" in t or " listed on " in t or "seed tag" in t or "innovation zone" in t
+            or ("will launch" in t and "spot" in t)):
         return "listing"
     if any(k in t for k in ("will list", "to list", "lists ", "listing", "will add", "new listing")):
         return "listing"
@@ -72,16 +84,24 @@ def item(exchange, title, url, ts):
 
 # ---------- exchange announcements ----------
 def binance():
-    url = ("https://www.binance.com/bapi/composite/v1/public/cms/article/list/query"
-           "?type=1&catalogId=48&pageNo=1&pageSize=30")
-    d = get(url)
-    out = []
-    for cat in d["data"]["catalogs"]:
-        for a in cat["articles"]:
-            out.append(item("Binance", a["title"],
-                            "https://www.binance.com/en/support/announcement/" + a["code"],
-                            iso(ts_ms=a.get("releaseDate"))))
-    return out
+    hdr = {"clienttype": "web", "lang": "en", "Accept-Language": "en-US,en;q=0.9"}
+    base = "https://www.binance.com/bapi/composite/v1/public/cms/article/"
+    attempts = [
+        (base + "catalog/list/query?catalogId=48&pageNo=1&pageSize=30", hdr),
+        (base + "list/query?type=1&catalogId=48&pageNo=1&pageSize=30", hdr),
+        (base + "list/query?type=1&pageNo=1&pageSize=30&catalogId=48&lang=en", None),
+    ]
+    d = first_ok(attempts)
+    data = d.get("data") or {}
+    arts = []
+    for cat in data.get("catalogs") or []:
+        arts += cat.get("articles") or []
+    arts += data.get("articles") or []
+    if not arts:
+        raise ValueError("no articles in response")
+    return [item("Binance", a["title"],
+                 "https://www.binance.com/en/support/announcement/" + a["code"],
+                 iso(ts_ms=a.get("releaseDate"))) for a in arts]
 
 
 def okx():
@@ -94,11 +114,11 @@ def okx():
 
 
 def bybit():
-    d = get("https://api.bybit.com/v5/announcements/index?locale=en-US&type=new_crypto&limit=30")
-    out = []
-    for a in d["result"]["list"]:
-        out.append(item("Bybit", a["title"], a["url"], iso(ts_ms=a.get("dateTimestamp"))))
-    return out
+    path = "/v5/announcements/index?locale=en-US&type=new_crypto&limit=30"
+    attempts = [("https://%s%s" % (h, path), None) for h in ("api.bybit.com", "api.bytick.com", "api.bybit.nl")]
+    d = first_ok(attempts)
+    return [item("Bybit", a["title"], a["url"], iso(ts_ms=a.get("dateTimestamp")))
+            for a in d["result"]["list"]]
 
 
 def kucoin():
@@ -109,31 +129,10 @@ def kucoin():
     return out
 
 
-# ---------- funding (early-stage projects) ----------
-def raises():
-    d = get("https://api.llama.fi/raises", timeout=40)
-    cutoff = time.time() - 45 * 86400
-    rows = [r for r in d.get("raises", []) if (r.get("date") or 0) >= cutoff]
-    rows.sort(key=lambda r: r["date"], reverse=True)
-    out = []
-    for r in rows[:100]:
-        out.append({
-            "name": r.get("name"),
-            "round": r.get("round"),
-            "amount_m": r.get("amount"),
-            "sector": r.get("sector") or r.get("category"),
-            "chains": r.get("chains") or [],
-            "leads": r.get("leadInvestors") or [],
-            "date": iso(ts_s=r["date"]),
-            "url": r.get("source") or "",
-        })
-    return out
-
-
-# ---------- prediction markets about upcoming token launches ----------
+# ---------- tokens that are expected to launch (prediction markets) ----------
 def polymarket():
     q = urllib.parse.quote("FDV")
-    d = get("https://gamma-api.polymarket.com/public-search?q=%s&events_status=active&limit_per_type=25" % q)
+    d = get("https://gamma-api.polymarket.com/public-search?q=%s&events_status=active&limit_per_type=50" % q)
     out = []
     for e in d.get("events", []):
         title = e.get("title") or ""
@@ -145,6 +144,30 @@ def polymarket():
             "url": "https://polymarket.com/event/" + (e.get("slug") or ""),
             "end": e.get("endDate"),
             "volume": e.get("volume"),
+        })
+    out.sort(key=lambda x: float(x.get("volume") or 0), reverse=True)
+    return out
+
+
+# ---------- newly tracked DeFi protocols (many have no token yet = possible future airdrop) ----------
+def protocols():
+    d = get("https://api.llama.fi/protocols", timeout=90)
+    cutoff = time.time() - 30 * 86400
+    rows = [p for p in d if (p.get("listedAt") or 0) >= cutoff]
+    rows.sort(key=lambda p: p["listedAt"], reverse=True)
+    out = []
+    for p in rows[:80]:
+        sym = (p.get("symbol") or "").strip()
+        no_token = sym in ("", "-")
+        out.append({
+            "name": p.get("name"),
+            "category": p.get("category"),
+            "chains": (p.get("chains") or [])[:3],
+            "tvl": p.get("tvl"),
+            "no_token": no_token,
+            "symbol": None if no_token else sym,
+            "date": iso(ts_s=p["listedAt"]),
+            "url": p.get("url") or "",
         })
     return out
 
@@ -198,7 +221,7 @@ def main():
         "status": status,
         "listings": listings,
         "polymarket": run("Polymarket", polymarket, status),
-        "raises": run("DefiLlama Raises", raises, status),
+        "protocols": run("DefiLlama New Protocols", protocols, status),
         "onchain": run("DexScreener", dexscreener, status),
     }
     with open(OUT, "w", encoding="utf-8") as f:
