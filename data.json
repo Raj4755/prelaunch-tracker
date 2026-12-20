@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T08:13:53.441867+00:00",
+ "updated": "2026-12-20T08:15:18.559186+00:00",
  "status": {
   "Binance": {
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 400: Bad Request"
+   "ok": true,
+   "count": 20,
+   "error": null
   },
   "OKX": {
    "ok": true,
@@ -23,13 +23,13 @@
   },
   "Polymarket": {
    "ok": true,
-   "count": 25,
+   "count": 50,
    "error": null
   },
-  "DefiLlama Raises": {
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 402: Payment Required"
+  "DefiLlama New Protocols": {
+   "ok": true,
+   "count": 80,
+   "error": null
   },
   "DexScreener": {
    "ok": true,
@@ -43,7 +43,7 @@
    "title": "Power Protocol (POWER) Listed on KuCoin",
    "url": "https://www.kucoin.com/announcement/en-power-protocol-power-listed-on-kucoin?lang=en_US",
    "date": "2026-12-18T04:19:00+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [
     "POWER"
    ],
@@ -72,7 +72,7 @@
    "title": "World Premiere: GenLayer (GEN) Listed on KuCoin",
    "url": "https://www.kucoin.com/announcement/en-world-premiere-genlayer-gen-listed-on-kucoin-1?lang=en_US",
    "date": "2026-12-15T09:39:00+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [
     "GEN"
    ],
@@ -92,7 +92,7 @@
    "title": "World Premiere: Openhelix (PHELIX) Listed on KuCoin",
    "url": "https://www.kucoin.com/announcement/en-world-premiere-openhelix-phelix-listed-on-kucoin?lang=en_US",
    "date": "2026-12-13T07:01:00+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [
     "PHELIX"
    ],
@@ -114,7 +114,7 @@
    "title": "World Premiere: Predict (PREDICT) Listed on KuCoin",
    "url": "https://www.kucoin.com/announcement/en-world-premiere-predict-predict-listed-on-kucoin?lang=en_US",
    "date": "2026-12-11T02:45:00+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [
     "PREDICT"
    ],
@@ -125,7 +125,7 @@
    "title": "World Premiere: Saturn (STRN) Listed on KuCoin",
    "url": "https://www.kucoin.com/announcement/en-world-premiere-saturn-strn-listed-on-kucoin-1?lang=en_US",
    "date": "2026-12-09T04:05:00+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [
     "STRN"
    ],
@@ -136,7 +136,7 @@
    "title": "OVERTAKE (TAKE) Listed on KuCoin",
    "url": "https://www.kucoin.com/announcement/en-overtake-take-listed-on-kucoin?lang=en_US",
    "date": "2026-12-09T02:08:00+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [
     "TAKE"
    ],
@@ -147,7 +147,7 @@
    "title": "Permacast (PWT) Listed on KuCoin",
    "url": "https://www.kucoin.com/announcement/en-permacast-pwt-listed-on-kucoin?lang=en_US",
    "date": "2026-12-03T02:57:00+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [
     "PWT"
    ],
@@ -176,7 +176,7 @@
    "title": "GAIB (GAIB) Listed on KuCoin",
    "url": "https://www.kucoin.com/announcement/en-gaib-gaib-listed-on-kucoin?lang=en_US",
    "date": "2026-11-27T03:38:00+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [
     "GAIB"
    ],
@@ -187,7 +187,7 @@
    "title": "Kinetiq (KNTQ) Listed on KuCoin",
    "url": "https://www.kucoin.com/announcement/en-kinetiq-kntq-listed-on-kucoin?lang=en_US",
    "date": "2026-11-27T03:04:00+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [
     "KNTQ"
    ],
@@ -207,7 +207,7 @@
    "title": "World Premiere: VerityAI (VERITY) Listed on KuCoin",
    "url": "https://www.kucoin.com/announcement/en-world-premiere-verityai-verity-listed-on-kucoin?lang=en_US",
    "date": "2026-11-25T08:17:00+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [
     "VERITY"
    ],
@@ -227,7 +227,7 @@
    "title": "Anthropic xStock (ANTX) Listed on KuCoin",
    "url": "https://www.kucoin.com/announcement/en-anthropic-xstock-antx-listed-on-kucoin?lang=en_US",
    "date": "2026-11-20T11:04:00+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [
     "ANTX"
    ],
@@ -247,7 +247,7 @@
    "title": "OKX will launch GRVT/USD for spot trading",
    "url": "https://www.okx.com/en-us/help/okx-will-launch-grvt-usd-for-spot-trading",
    "date": "2026-07-30T03:00:09.238000+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [],
    "new": false
   },
@@ -256,7 +256,7 @@
    "title": "OKX will launch AEON/USD for spot trading",
    "url": "https://www.okx.com/en-us/help/okx-will-launch-aeon-usd-for-spot-trading",
    "date": "2026-07-27T03:00:10.459000+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [],
    "new": false
   },
@@ -265,7 +265,7 @@
    "title": "OKX will launch CARDS/USD for spot trading",
    "url": "https://www.okx.com/en-us/help/okx-will-launch-cards-usd-for-spot-trading",
    "date": "2026-06-25T02:00:09.690000+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [],
    "new": false
   },
@@ -283,7 +283,7 @@
    "title": "OKX will launch RE/USD for spot trading",
    "url": "https://www.okx.com/en-us/help/okx-will-launch-re-usd-for-spot-trading",
    "date": "2026-06-18T02:00:10.357000+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [],
    "new": false
   },
@@ -310,7 +310,7 @@
    "title": "OKX will launch GRAM/USD for spot trading",
    "url": "https://www.okx.com/en-us/help/okx-will-launch-gram-usd-for-spot-trading",
    "date": "2026-06-17T07:30:05.331000+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [],
    "new": false
   },
@@ -328,7 +328,7 @@
    "title": "OKX will launch IRYS/USD for spot trading",
    "url": "https://www.okx.com/en-us/help/okx-will-launch-irys-usd-for-spot-trading",
    "date": "2026-05-26T14:15:18.091000+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [],
    "new": false
   },
@@ -346,7 +346,7 @@
    "title": "OKX will launch AI/USD for spot trading",
    "url": "https://www.okx.com/en-us/help/okx-will-launch-ai-usd-for-spot-trading",
    "date": "2026-05-22T07:30:09.271000+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [],
    "new": false
   },
@@ -355,7 +355,7 @@
    "title": "OKX will launch PROS/USD for spot trading",
    "url": "https://www.okx.com/en-us/help/okx-will-launch-pros-usd-for-spot-trading",
    "date": "2026-05-13T04:00:15.142000+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [],
    "new": false
   },
@@ -391,7 +391,7 @@
    "title": "OKX will launch EDGE/USD for spot trading",
    "url": "https://www.okx.com/en-us/help/okx-will-launch-edge-usd-for-spot-trading",
    "date": "2026-05-06T05:00:14.841000+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [],
    "new": false
   },
@@ -400,35 +400,205 @@
    "title": "OKX will launch MEGA/USD for spot trading",
    "url": "https://www.okx.com/en-us/help/okx-will-launch-mega-usd-for-spot-trading",
    "date": "2026-04-30T10:15:09.125000+00:00",
-   "category": "other",
+   "category": "listing",
    "tickers": [],
    "new": false
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
+   "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
+   "date": null,
+   "category": "futures",
+   "tickers": [],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
+   "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
+   "date": null,
+   "category": "futures",
+   "tickers": [],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
+   "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
+   "date": null,
+   "category": "listing",
+   "tickers": [],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
+   "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
+   "date": null,
+   "category": "other",
+   "tickers": [],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
+   "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
+   "date": null,
+   "category": "futures",
+   "tickers": [],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+   "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
+   "date": null,
+   "category": "listing",
+   "tickers": [
+    "PREDICT"
+   ],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Will Resume Listing of Predict (PREDICT)",
+   "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
+   "date": null,
+   "category": "listing",
+   "tickers": [
+    "PREDICT"
+   ],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Adds New JPY Spot Trading Pairs and Launches Zero Maker Fee Promotion - 2026-12-14",
+   "url": "https://www.binance.com/en/support/announcement/b267fc0660104973be898182153a9b5d",
+   "date": null,
+   "category": "other",
+   "tickers": [],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+   "url": "https://www.binance.com/en/support/announcement/f06c83e4cb8c49b49920120335584004",
+   "date": null,
+   "category": "listing",
+   "tickers": [],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+   "url": "https://www.binance.com/en/support/announcement/153f84a0fadc4700aa48f1725ad164f9",
+   "date": null,
+   "category": "other",
+   "tickers": [],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)",
+   "url": "https://www.binance.com/en/support/announcement/13229760a8d2412eb063f6005c3229f8",
+   "date": null,
+   "category": "futures",
+   "tickers": [],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03",
+   "url": "https://www.binance.com/en/support/announcement/986b1f7331e34da19c4e84eac2fe569f",
+   "date": null,
+   "category": "other",
+   "tickers": [],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
+   "url": "https://www.binance.com/en/support/announcement/2751a27fb79f41968a3273d535b6158c",
+   "date": null,
+   "category": "listing",
+   "tickers": [
+    "MON"
+   ],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-03)",
+   "url": "https://www.binance.com/en/support/announcement/3a0a137ca77d4871a5be98734ae76653",
+   "date": null,
+   "category": "futures",
+   "tickers": [],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Will List Monad (MON) with Seed Tag Applied",
+   "url": "https://www.binance.com/en/support/announcement/05eeda9d94484204b67d2fb8dd7ebd38",
+   "date": null,
+   "category": "listing",
+   "tickers": [
+    "MON"
+   ],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+   "url": "https://www.binance.com/en/support/announcement/6656520f1f3444b1a29716254ea2c41d",
+   "date": null,
+   "category": "listing",
+   "tickers": [],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Exchange Adds New Tencent, Minimax, and Z.AI bStocks Trading Pairs on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-12-01",
+   "url": "https://www.binance.com/en/support/announcement/f0af5f4dd2864cd288b8b74ce01952f5",
+   "date": null,
+   "category": "other",
+   "tickers": [],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+   "url": "https://www.binance.com/en/support/announcement/af27d587264a480d85166b57f3460868",
+   "date": null,
+   "category": "listing",
+   "tickers": [],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Exchange Adds New bStocks Trading Pair on Binance Spot/Convert and Extends Zero Maker Fee Promotion - 2026-11-30",
+   "url": "https://www.binance.com/en/support/announcement/515fd08935bd4b9c92096f0e1a18dc8c",
+   "date": null,
+   "category": "other",
+   "tickers": [],
+   "new": true
+  },
+  {
+   "exchange": "Binance",
+   "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)",
+   "url": "https://www.binance.com/en/support/announcement/81280e617df24bf7a35ac5f109b1065a",
+   "date": null,
+   "category": "futures",
+   "tickers": [],
+   "new": true
   }
  ],
  "polymarket": [
-  {
-   "title": "Metamask FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/metamask-fdv-above-one-day-after-launch",
-   "end": "2027-01-01T05:00:00Z",
-   "volume": 3537855.427866
-  },
   {
    "title": "Opensea FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/opensea-fdv-above-one-day-after-launch",
    "end": "2027-01-01T05:00:00Z",
    "volume": 7151972.759991
-  },
-  {
-   "title": "Ink FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/ink-fdv-above-one-day-after-launch",
-   "end": "2027-01-01T05:00:00Z",
-   "volume": 1394561.257714
-  },
-  {
-   "title": "Beezie FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/beezie-fdv-above-one-day-after-launch-20260804180933865",
-   "end": "2028-01-01T04:59:00Z",
-   "volume": 35356.706665
   },
   {
    "title": "Variational FDV above ___ one day after launch?",
@@ -437,40 +607,28 @@
    "volume": 5913250.029835
   },
   {
+   "title": "Metamask FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/metamask-fdv-above-one-day-after-launch",
+   "end": "2027-01-01T05:00:00Z",
+   "volume": 3537855.427866
+  },
+  {
    "title": "StandX FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/standx-fdv-above-one-day-after-launch",
    "end": "2027-01-01T04:59:00Z",
    "volume": 1883331.4551229998
   },
   {
-   "title": "Arc FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/arc-fdv-above-one-day-after-launch",
-   "end": "2028-01-01T05:00:00Z",
-   "volume": 124880.579483
-  },
-  {
-   "title": "Tabi FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/tabi-fdv-above-one-day-after-launch",
+   "title": "Ink FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/ink-fdv-above-one-day-after-launch",
    "end": "2027-01-01T05:00:00Z",
-   "volume": 66012.917272
+   "volume": 1394561.257714
   },
   {
-   "title": "Multipli.fi FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/multiplifi-fdv-above-one-day-after-launch",
+   "title": "Base FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/base-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 70488.320391
-  },
-  {
-   "title": "Ostium FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/ostium-fdv-above-one-day-after-launch",
-   "end": "2027-01-01T05:00:00Z",
-   "volume": 277824.860643
-  },
-  {
-   "title": "Apyx FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/apyx-fdv-above-one-day-after-launch",
-   "end": "2028-01-01T05:00:00Z",
-   "volume": 75002.150089
+   "volume": 977603.383087
   },
   {
    "title": "Abstract FDV above ___ one day after launch?",
@@ -479,28 +637,22 @@
    "volume": 665588.261417
   },
   {
-   "title": "Tuyo FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/tuyo-fdv-above-one-day-after-launch",
-   "end": "2028-01-01T05:00:00Z",
-   "volume": 53468.410397
+   "title": "Reya FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/reya-fdv-above-one-day-after-launch",
+   "end": "2027-01-01T04:59:00Z",
+   "volume": 583327.877052
   },
   {
-   "title": "AlloX FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/allox-fdv-above-one-day-after-launch",
-   "end": "2028-01-01T04:59:00Z",
-   "volume": 21530.135808
+   "title": "Papertrade FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/papertrade-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 457809.733144
   },
   {
-   "title": "Relay FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/relay-fdv-above-one-day-after-launch",
-   "end": "2028-01-01T05:00:00Z",
-   "volume": 60192.86472899999
-  },
-  {
-   "title": "Unit FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/unit-fdv-above-one-day-after-launch",
-   "end": "2028-01-01T05:00:00Z",
-   "volume": 278075.09011
+   "title": "Felix FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/felix-fdv-above-one-day-after-launch",
+   "end": "2027-01-01T04:59:00Z",
+   "volume": 451491.55427200004
   },
   {
    "title": "Hyperbeat FDV above ___ one day after launch?",
@@ -509,34 +661,16 @@
    "volume": 432483.754723
   },
   {
-   "title": "Betmoar FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/betmoar-fdv-above-one-day-after-launch",
+   "title": "Unit FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/unit-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 41265.304744
+   "volume": 278075.09011
   },
   {
-   "title": "Jumper FDV one day after launch?",
-   "url": "https://polymarket.com/event/jumper-fdv-above-one-day-after-launch",
-   "end": "2028-01-02T05:00:00Z",
-   "volume": 119263.415846
-  },
-  {
-   "title": "Valantis FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/valantis-fdv-above-one-day-after-launch",
-   "end": "2028-01-01T05:00:00Z",
-   "volume": 26187.909586
-  },
-  {
-   "title": "Ethereal FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/ethereal-fdv-above-one-day-after-launch-774",
-   "end": "2028-01-01T05:00:00Z",
-   "volume": 98748.637298
-  },
-  {
-   "title": "Hotstuff FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/hotstuff-fdv-above-one-day-after-launch",
-   "end": "2028-01-01T05:00:00Z",
-   "volume": 40929.962115
+   "title": "Ostium FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/ostium-fdv-above-one-day-after-launch",
+   "end": "2027-01-01T05:00:00Z",
+   "volume": 277824.860643
   },
   {
    "title": "Hurupay FDV above ___ one day after launch?",
@@ -545,19 +679,1124 @@
    "volume": 265602.132962
   },
   {
+   "title": "Printr FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/printr-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 237885.197843
+  },
+  {
+   "title": "Pacifica FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/pacifica-fdv-above-one-day-after-launch",
+   "end": "2027-01-01T05:00:00Z",
+   "volume": 237663.831613
+  },
+  {
+   "title": "Theo FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/theo-fdv-above-one-day-after-launch",
+   "end": "2027-01-01T05:00:00Z",
+   "volume": 234159.597028
+  },
+  {
+   "title": "Probable FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/probable-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 173773.687707
+  },
+  {
+   "title": "Arc FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/arc-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 124880.579483
+  },
+  {
+   "title": "Jumper FDV one day after launch?",
+   "url": "https://polymarket.com/event/jumper-fdv-above-one-day-after-launch",
+   "end": "2028-01-02T05:00:00Z",
+   "volume": 119263.415846
+  },
+  {
+   "title": "Surf FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/surf-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 116034.07010900004
+  },
+  {
+   "title": "Ethereal FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/ethereal-fdv-above-one-day-after-launch-774",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 98748.637298
+  },
+  {
+   "title": "Ventuals FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/ventuals-fdv-above-one-day-after-launch",
+   "end": "2027-01-01T05:00:00Z",
+   "volume": 92176.781853
+  },
+  {
+   "title": "Apyx FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/apyx-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 75002.150089
+  },
+  {
+   "title": "Multipli.fi FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/multiplifi-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 70488.320391
+  },
+  {
+   "title": "HUDL FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/huddle-fdv-above-one-day-after-launch-864",
+   "end": "2027-01-01T05:00:00Z",
+   "volume": 69746.255916
+  },
+  {
+   "title": "MagicBlock FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/magicblock-fdv-above-one-day-after-launch",
+   "end": "2027-01-01T05:00:00Z",
+   "volume": 69283.579691
+  },
+  {
+   "title": "Tabi FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/tabi-fdv-above-one-day-after-launch",
+   "end": "2027-01-01T05:00:00Z",
+   "volume": 66012.917272
+  },
+  {
+   "title": "GMGN FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/gmgn-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 65400.402677
+  },
+  {
+   "title": "QFEX FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/qfex-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 61264.110591000004
+  },
+  {
+   "title": "Relay FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/relay-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 60192.86472899999
+  },
+  {
+   "title": "Makina FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/makina-fdv-above-one-day-after-launch",
+   "end": "2027-01-01T05:00:00Z",
+   "volume": 59484.798055
+  },
+  {
+   "title": "Dreamcash FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/dreamcash-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 58363.445244
+  },
+  {
+   "title": "Tuyo FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/tuyo-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 53468.410397
+  },
+  {
+   "title": "Betmoar FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/betmoar-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 41265.304744
+  },
+  {
+   "title": "Hotstuff FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/hotstuff-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 40929.962115
+  },
+  {
+   "title": "Tori Finance FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/tori-finance-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 40714.610202
+  },
+  {
+   "title": "Perena FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/perena-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 38626.750986
+  },
+  {
+   "title": "Beezie FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/beezie-fdv-above-one-day-after-launch-20260804180933865",
+   "end": "2028-01-01T04:59:00Z",
+   "volume": 35356.706665
+  },
+  {
    "title": "3Jane FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/3jane-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
    "volume": 34499.381763
   },
   {
-   "title": "Base FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/base-fdv-above-one-day-after-launch",
+   "title": "Neutrl FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/neutrl-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 977603.383087
+   "volume": 30194.214466999998
+  },
+  {
+   "title": "City Protocol FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/city-protocol-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 29579.471505
+  },
+  {
+   "title": "Valantis FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/valantis-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 26187.909586
+  },
+  {
+   "title": "TownSquare FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/townsquare-fdv-above-one-day-after-launch-20260720191919468",
+   "end": "2028-01-01T04:59:00Z",
+   "volume": 25751.409679
+  },
+  {
+   "title": "Linera FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/linera-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T04:59:00Z",
+   "volume": 22620.917305
+  },
+  {
+   "title": "AlloX FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/allox-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T04:59:00Z",
+   "volume": 21530.135808
+  },
+  {
+   "title": "Decibel FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/decibel-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 20322.904316999997
+  },
+  {
+   "title": "Noble FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/noble-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 19153.981648
+  },
+  {
+   "title": "Slingshot FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/slingshot-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 18774.387237
+  },
+  {
+   "title": "Fuse Energy FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/fuse-energy-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": null
   }
  ],
- "raises": [],
+ "protocols": [
+  {
+   "name": "Gala Bridge",
+   "category": "Bridge",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl": 41140.71431790925,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-19T16:27:15+00:00",
+   "url": "https://app.gala.com/"
+  },
+  {
+   "name": "DI Check-in",
+   "category": "Identity & Reputation",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-19T09:27:05+00:00",
+   "url": ""
+  },
+  {
+   "name": "DI Engine V3",
+   "category": "AI Agents",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-19T09:27:05+00:00",
+   "url": ""
+  },
+  {
+   "name": "Moose Trade",
+   "category": "DEX Aggregator",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-19T04:38:21+00:00",
+   "url": ""
+  },
+  {
+   "name": "Xtrahype Vaults",
+   "category": "Liquidity Manager",
+   "chains": [
+    "Elysium Kinetiq",
+    "Hyperliquid L1"
+   ],
+   "tvl": 265.624492314843,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-19T04:27:21+00:00",
+   "url": ""
+  },
+  {
+   "name": "Xtrahype DEX",
+   "category": "Dexs",
+   "chains": [
+    "Elysium Kinetiq"
+   ],
+   "tvl": 72.92756799017626,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-19T04:27:21+00:00",
+   "url": ""
+  },
+  {
+   "name": "Xtrahype liquidHYPE",
+   "category": "Yield",
+   "chains": [
+    "Elysium Kinetiq"
+   ],
+   "tvl": 3.303123919640018,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-19T04:27:21+00:00",
+   "url": ""
+  },
+  {
+   "name": "J Tools",
+   "category": "Launchpad",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-19T04:24:55+00:00",
+   "url": ""
+  },
+  {
+   "name": "Qwoop",
+   "category": "Launchpad",
+   "chains": [
+    "Algorand"
+   ],
+   "tvl": 4773.230195030762,
+   "no_token": false,
+   "symbol": "QWOOP",
+   "date": "2026-12-19T04:03:43+00:00",
+   "url": ""
+  },
+  {
+   "name": "Skycore",
+   "category": "ve-Incentive Automator",
+   "chains": [
+    "Base"
+   ],
+   "tvl": 206446.4255658932,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-19T03:59:55+00:00",
+   "url": ""
+  },
+  {
+   "name": "Globe ATLAS",
+   "category": "Interface",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-18T21:06:51+00:00",
+   "url": "https://globemarkets.xyz/"
+  },
+  {
+   "name": "Globe ATLAS Spot",
+   "category": "Interface",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-18T21:06:51+00:00",
+   "url": "https://globemarkets.xyz/"
+  },
+  {
+   "name": "PERPTools ATLAS",
+   "category": "Interface",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-18T21:06:51+00:00",
+   "url": "https://app.perptools.ai/"
+  },
+  {
+   "name": "PERPTools ATLAS Spot",
+   "category": "Interface",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-18T21:06:51+00:00",
+   "url": "https://app.perptools.ai/"
+  },
+  {
+   "name": "GTE ATLAS",
+   "category": "Interface",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-18T21:06:51+00:00",
+   "url": "https://app.gte.xyz/"
+  },
+  {
+   "name": "GTE ATLAS Spot",
+   "category": "Interface",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-18T21:06:51+00:00",
+   "url": "https://app.gte.xyz/"
+  },
+  {
+   "name": "LayerZero ATLAS Spot",
+   "category": "Dexs",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-18T21:06:51+00:00",
+   "url": "https://atlas.layerzero.network/"
+  },
+  {
+   "name": "SaabFi",
+   "category": "Lending",
+   "chains": [
+    "Base"
+   ],
+   "tvl": 625.1259599417892,
+   "no_token": false,
+   "symbol": "SAABFI",
+   "date": "2026-12-18T20:43:58+00:00",
+   "url": ""
+  },
+  {
+   "name": "Native Core Bridge",
+   "category": "Bridge",
+   "chains": [
+    "Morph",
+    "Ethereum",
+    "Binance"
+   ],
+   "tvl": 13029789.292581096,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-18T17:02:18+00:00",
+   "url": "https://native.org/"
+  },
+  {
+   "name": "GUM Bridge",
+   "category": "Bridge",
+   "chains": [
+    "Solana",
+    "Arbitrum",
+    "Base"
+   ],
+   "tvl": 1935381.0090162677,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-18T17:02:18+00:00",
+   "url": "https://gum.ag/"
+  },
+  {
+   "name": "Banos Tools",
+   "category": "Interface",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-18T16:59:44+00:00",
+   "url": "https://banostools.com"
+  },
+  {
+   "name": "INOLAH Perps",
+   "category": "Interface",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-18T16:52:44+00:00",
+   "url": ""
+  },
+  {
+   "name": "Kurai",
+   "category": "Interface",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-18T16:51:01+00:00",
+   "url": "https://kurai.trade"
+  },
+  {
+   "name": "Lean AMM V2",
+   "category": "Dexs",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-18T16:45:42+00:00",
+   "url": ""
+  },
+  {
+   "name": "INOLAH",
+   "category": "Wallets",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-18T16:09:03+00:00",
+   "url": ""
+  },
+  {
+   "name": "GTE Perps",
+   "category": "Interface",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-18T11:17:35+00:00",
+   "url": "https://app.gte.xyz/portfolio"
+  },
+  {
+   "name": "Vanta Network",
+   "category": "Decentralized AI",
+   "chains": [],
+   "tvl": null,
+   "no_token": false,
+   "symbol": "VANTA",
+   "date": "2026-12-17T21:28:05+00:00",
+   "url": ""
+  },
+  {
+   "name": "The Prospectors Reserve",
+   "category": "Reserve Currency",
+   "chains": [
+    "Robinhood Chain"
+   ],
+   "tvl": 556.6384917476289,
+   "no_token": false,
+   "symbol": "PROSPECT",
+   "date": "2026-12-17T03:16:44+00:00",
+   "url": ""
+  },
+  {
+   "name": "Obex",
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl": 229215570.9125843,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-17T03:12:34+00:00",
+   "url": ""
+  },
+  {
+   "name": "Kuantum",
+   "category": "Wallets",
+   "chains": [
+    "Kadena"
+   ],
+   "tvl": 441.8565645924562,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-17T03:11:29+00:00",
+   "url": ""
+  },
+  {
+   "name": "Brasil Bitcoin",
+   "category": "CEX",
+   "chains": [
+    "Bitcoin",
+    "Tron",
+    "Ripple"
+   ],
+   "tvl": 2574783.339410251,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-17T03:09:46+00:00",
+   "url": "https://brasilbitcoin.com.br"
+  },
+  {
+   "name": "Ether Share",
+   "category": "Launchpad",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-17T03:07:15+00:00",
+   "url": ""
+  },
+  {
+   "name": "ONTRENCH",
+   "category": "Launchpad",
+   "chains": [
+    "Elysium Kinetiq"
+   ],
+   "tvl": 4.670589005060011,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-16T10:13:14+00:00",
+   "url": ""
+  },
+  {
+   "name": "AiLGNS OTC",
+   "category": "OTC Marketplace",
+   "chains": [
+    "Anubis",
+    "Polygon"
+   ],
+   "tvl": 177961.4075165788,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-16T01:12:19+00:00",
+   "url": ""
+  },
+  {
+   "name": "DashsWallet Aggregator",
+   "category": "DEX Aggregator",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-16T00:06:14+00:00",
+   "url": "https://dashswallet.com/"
+  },
+  {
+   "name": "Quadra",
+   "category": "Launchpad",
+   "chains": [
+    "Base"
+   ],
+   "tvl": 217673.65279552856,
+   "no_token": false,
+   "symbol": "QUADRA",
+   "date": "2026-12-15T23:38:17+00:00",
+   "url": ""
+  },
+  {
+   "name": "Lean Launch",
+   "category": "Launchpad",
+   "chains": [
+    "Solana"
+   ],
+   "tvl": 1667.9972850977363,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-15T23:27:20+00:00",
+   "url": ""
+  },
+  {
+   "name": "CheeseLock",
+   "category": "Token Locker",
+   "chains": [
+    "Binance"
+   ],
+   "tvl": 387996.63081658294,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-15T17:24:51+00:00",
+   "url": "https://www.cheesepad.ai/locks"
+  },
+  {
+   "name": "Strike Labs",
+   "category": "Options",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-15T17:14:18+00:00",
+   "url": ""
+  },
+  {
+   "name": "HyperLink hlHYPE",
+   "category": "Liquid Staking",
+   "chains": [
+    "Hyperliquid L1"
+   ],
+   "tvl": 8521508.88912424,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-15T17:04:56+00:00",
+   "url": "https://www.hyperlink.xyz"
+  },
+  {
+   "name": "RATS Finance Aggregator",
+   "category": "DEX Aggregator",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-15T17:02:53+00:00",
+   "url": ""
+  },
+  {
+   "name": "RATS Finance Bridge",
+   "category": "Bridge Aggregators",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-15T17:02:53+00:00",
+   "url": ""
+  },
+  {
+   "name": "SUPRO Finance",
+   "category": "RWA",
+   "chains": [
+    "Binance"
+   ],
+   "tvl": 2095864.215995394,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-15T14:13:51+00:00",
+   "url": "https://suprofinance.xyz/"
+  },
+  {
+   "name": "Figure Tokenized Securities",
+   "category": "RWA",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-15T09:28:44+00:00",
+   "url": "https://www.figuremarkets.com/"
+  },
+  {
+   "name": "BELL Pools",
+   "category": "Dexs",
+   "chains": [
+    "Robinhood Chain"
+   ],
+   "tvl": 206.9509990113747,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-15T03:43:17+00:00",
+   "url": ""
+  },
+  {
+   "name": "InoLotto",
+   "category": "Gaming",
+   "chains": [
+    "Cronos"
+   ],
+   "tvl": 1402.2429049878679,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-15T03:12:49+00:00",
+   "url": ""
+  },
+  {
+   "name": "ApexL4",
+   "category": "Interface",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-15T03:05:05+00:00",
+   "url": "https://apexl4.trade"
+  },
+  {
+   "name": "Planemo Trading",
+   "category": "Interface",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-15T02:47:57+00:00",
+   "url": ""
+  },
+  {
+   "name": "MNX",
+   "category": "Derivatives",
+   "chains": [
+    "MegaETH"
+   ],
+   "tvl": 1596856.1450286391,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-15T02:46:06+00:00",
+   "url": ""
+  },
+  {
+   "name": "XClear",
+   "category": "Derivatives",
+   "chains": [
+    "Binance"
+   ],
+   "tvl": 508.71575901485164,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-15T02:44:44+00:00",
+   "url": ""
+  },
+  {
+   "name": "AssetClaw Swap",
+   "category": "DEX Aggregator",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-15T02:42:55+00:00",
+   "url": ""
+  },
+  {
+   "name": "STRK20",
+   "category": "Privacy",
+   "chains": [
+    "Starknet"
+   ],
+   "tvl": 1637493.9152279154,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-15T02:37:03+00:00",
+   "url": ""
+  },
+  {
+   "name": "Carbium xMM",
+   "category": "Dexs",
+   "chains": [
+    "Solana"
+   ],
+   "tvl": 0,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-15T02:32:44+00:00",
+   "url": ""
+  },
+  {
+   "name": "Spin Trading",
+   "category": "AI Agents",
+   "chains": [
+    "Robinhood Chain"
+   ],
+   "tvl": 403.92695870055894,
+   "no_token": false,
+   "symbol": "SPIN",
+   "date": "2026-12-15T02:19:53+00:00",
+   "url": ""
+  },
+  {
+   "name": "Plether",
+   "category": "Derivatives",
+   "chains": [
+    "Arbitrum"
+   ],
+   "tvl": 85631.86546879084,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-15T01:21:58+00:00",
+   "url": ""
+  },
+  {
+   "name": "SUBFROSTAMM",
+   "category": "Dexs",
+   "chains": [
+    "Bitcoin"
+   ],
+   "tvl": 9062082.088864319,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-14T23:54:56+00:00",
+   "url": ""
+  },
+  {
+   "name": "Taco V3",
+   "category": "Derivatives",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-14T23:23:42+00:00",
+   "url": ""
+  },
+  {
+   "name": "Doggy Diamondz Lockz",
+   "category": "Token Locker",
+   "chains": [
+    "Arbitrum",
+    "Robinhood Chain",
+    "Base"
+   ],
+   "tvl": 10.30616418753638,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-14T17:47:52+00:00",
+   "url": ""
+  },
+  {
+   "name": "Doggy Diamondz Vault",
+   "category": "Indexes",
+   "chains": [
+    "Arbitrum",
+    "Base",
+    "Robinhood Chain"
+   ],
+   "tvl": 51.922157860709845,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-14T17:47:48+00:00",
+   "url": ""
+  },
+  {
+   "name": "HERMES",
+   "category": "Derivatives",
+   "chains": [],
+   "tvl": null,
+   "no_token": false,
+   "symbol": "HERMES",
+   "date": "2026-12-14T17:32:44+00:00",
+   "url": ""
+  },
+  {
+   "name": "Comet",
+   "category": "Launchpad",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-14T17:30:36+00:00",
+   "url": ""
+  },
+  {
+   "name": "Qubyt DEX",
+   "category": "Dexs",
+   "chains": [
+    "Starknet"
+   ],
+   "tvl": 561.0898297873659,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-14T17:29:47+00:00",
+   "url": ""
+  },
+  {
+   "name": "Kalos Launch",
+   "category": "Launchpad",
+   "chains": [
+    "Elysium Kinetiq",
+    "Base",
+    "Robinhood Chain"
+   ],
+   "tvl": 34010.85009995167,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-14T16:38:09+00:00",
+   "url": ""
+  },
+  {
+   "name": "MintTerminal",
+   "category": "Launchpad",
+   "chains": [
+    "Solana"
+   ],
+   "tvl": 11.185837478765627,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-14T04:29:15+00:00",
+   "url": ""
+  },
+  {
+   "name": "Hypurr Desk",
+   "category": "Interface",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-14T03:58:06+00:00",
+   "url": ""
+  },
+  {
+   "name": "Backpack Tokenized Stocks",
+   "category": "RWA",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-13T19:23:28+00:00",
+   "url": "https://backpack.exchange"
+  },
+  {
+   "name": "SoneVibe V3",
+   "category": "Dexs",
+   "chains": [
+    "Binance",
+    "Base",
+    "Soneium"
+   ],
+   "tvl": 2086.5102842429583,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-12T18:49:47+00:00",
+   "url": ""
+  },
+  {
+   "name": "Bloxwap Papertrade",
+   "category": "Interface",
+   "chains": [],
+   "tvl": null,
+   "no_token": false,
+   "symbol": "BLOXWAP",
+   "date": "2026-12-12T18:24:36+00:00",
+   "url": "https://bloxwap.com"
+  },
+  {
+   "name": "Pons V3",
+   "category": "Launchpad",
+   "chains": [],
+   "tvl": null,
+   "no_token": false,
+   "symbol": "PONS",
+   "date": "2026-12-12T17:58:04+00:00",
+   "url": "https://www.ponsfamily.com/launchpad"
+  },
+  {
+   "name": "MeritSwap",
+   "category": "Bridge Aggregator",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-12T15:12:48+00:00",
+   "url": ""
+  },
+  {
+   "name": "goton",
+   "category": "Launchpad",
+   "chains": [
+    "Robinhood Chain"
+   ],
+   "tvl": 42.180927198507895,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-11T20:51:17+00:00",
+   "url": ""
+  },
+  {
+   "name": "Mine Drops",
+   "category": "Gamified Mining",
+   "chains": [
+    "Wax"
+   ],
+   "tvl": 1.8932243201848098,
+   "no_token": false,
+   "symbol": "GEMS",
+   "date": "2026-12-11T20:43:52+00:00",
+   "url": ""
+  },
+  {
+   "name": "QPad Launchpad",
+   "category": "Launchpad",
+   "chains": [],
+   "tvl": null,
+   "no_token": false,
+   "symbol": "QPAD",
+   "date": "2026-12-11T09:44:39+00:00",
+   "url": ""
+  },
+  {
+   "name": "QPad Pools",
+   "category": "Launchpad",
+   "chains": [],
+   "tvl": null,
+   "no_token": false,
+   "symbol": "QPAD",
+   "date": "2026-12-11T09:44:39+00:00",
+   "url": ""
+  },
+  {
+   "name": "Meteora DLMM Pro",
+   "category": "Dexs",
+   "chains": [
+    "Solana"
+   ],
+   "tvl": 2644024.245529782,
+   "no_token": false,
+   "symbol": "MET",
+   "date": "2026-12-11T00:55:01+00:00",
+   "url": "https://app.meteora.ag/"
+  },
+  {
+   "name": "Retain",
+   "category": "Lending",
+   "chains": [
+    "Elysium Kinetiq"
+   ],
+   "tvl": 9.572775645546764e-08,
+   "no_token": false,
+   "symbol": "RETAIN",
+   "date": "2026-12-11T00:53:55+00:00",
+   "url": ""
+  },
+  {
+   "name": "Allez Labs",
+   "category": "Risk Curators",
+   "chains": [
+    "Solana"
+   ],
+   "tvl": 12947506.308727462,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-11T00:49:11+00:00",
+   "url": ""
+  },
+  {
+   "name": "Bower",
+   "category": "Yield",
+   "chains": [
+    "Solana"
+   ],
+   "tvl": 64563.24188099171,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-11T00:49:11+00:00",
+   "url": ""
+  },
+  {
+   "name": "Gerbami V2",
+   "category": "Dexs",
+   "chains": [
+    "Hyperliquid L1"
+   ],
+   "tvl": 169.93421080559395,
+   "no_token": false,
+   "symbol": "GEBA",
+   "date": "2026-12-11T00:49:11+00:00",
+   "url": ""
+  },
+  {
+   "name": "NexFi DEX Aggregator",
+   "category": "DEX Aggregator",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-11T00:47:35+00:00",
+   "url": ""
+  }
+ ],
  "onchain": [
   {
    "chain": "solana",
