@@ -1,1 +1,859 @@
-{"updated":"2026-12-20T00:00:00+00:00","status":{},"listings":[],"polymarket":[],"raises":[],"onchain":[]}
+{
+ "updated": "2026-12-20T07:49:07.627512+00:00",
+ "status": {
+  "Binance": {
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "OKX": {
+   "ok": true,
+   "count": 20,
+   "error": null
+  },
+  "Bybit": {
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "KuCoin": {
+   "ok": true,
+   "count": 18,
+   "error": null
+  },
+  "Polymarket": {
+   "ok": true,
+   "count": 25,
+   "error": null
+  },
+  "DefiLlama Raises": {
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 402: Payment Required"
+  },
+  "DexScreener": {
+   "ok": true,
+   "count": 30,
+   "error": null
+  }
+ },
+ "listings": [
+  {
+   "exchange": "KuCoin",
+   "title": "Power Protocol (POWER) Listed on KuCoin",
+   "url": "https://www.kucoin.com/announcement/en-power-protocol-power-listed-on-kucoin?lang=en_US",
+   "date": "2026-12-18T04:19:00+00:00",
+   "category": "other",
+   "tickers": [
+    "POWER"
+   ],
+   "new": false
+  },
+  {
+   "exchange": "KuCoin",
+   "title": "KuCoin Futures Will Launch the COIN-Margined BTC Quarterly 0326 Delivery Contract",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-launch-the-coin-margined-btc-quarterly-0326-delivery-contract?lang=en_US",
+   "date": "2026-12-17T09:27:00+00:00",
+   "category": "futures",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "KuCoin",
+   "title": "KuCoin Futures Will List Multiple Stock Index Perpetual Contracts (2026-12-16)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-list-multiple-stock-index-perpetual-contracts-2026-12-16?lang=en_US",
+   "date": "2026-12-16T04:02:00+00:00",
+   "category": "listing",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "KuCoin",
+   "title": "World Premiere: GenLayer (GEN) Listed on KuCoin",
+   "url": "https://www.kucoin.com/announcement/en-world-premiere-genlayer-gen-listed-on-kucoin-1?lang=en_US",
+   "date": "2026-12-15T09:39:00+00:00",
+   "category": "other",
+   "tickers": [
+    "GEN"
+   ],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "EURC/USDC is now available on OKX Brazil",
+   "url": "https://www.okx.com/en-us/help/nova-listagem-eurc-usdc",
+   "date": "2026-12-14T18:33:45.804000+00:00",
+   "category": "other",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "KuCoin",
+   "title": "World Premiere: Openhelix (PHELIX) Listed on KuCoin",
+   "url": "https://www.kucoin.com/announcement/en-world-premiere-openhelix-phelix-listed-on-kucoin?lang=en_US",
+   "date": "2026-12-13T07:01:00+00:00",
+   "category": "other",
+   "tickers": [
+    "PHELIX"
+   ],
+   "new": false
+  },
+  {
+   "exchange": "KuCoin",
+   "title": "KuCoin Adding Predict (PREDICT) to Futures,  Convert & Payment Services",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-adding-predict-predict-to-futures-convert-payment-services?lang=en_US",
+   "date": "2026-12-11T09:29:00+00:00",
+   "category": "futures",
+   "tickers": [
+    "PREDICT"
+   ],
+   "new": false
+  },
+  {
+   "exchange": "KuCoin",
+   "title": "World Premiere: Predict (PREDICT) Listed on KuCoin",
+   "url": "https://www.kucoin.com/announcement/en-world-premiere-predict-predict-listed-on-kucoin?lang=en_US",
+   "date": "2026-12-11T02:45:00+00:00",
+   "category": "other",
+   "tickers": [
+    "PREDICT"
+   ],
+   "new": false
+  },
+  {
+   "exchange": "KuCoin",
+   "title": "World Premiere: Saturn (STRN) Listed on KuCoin",
+   "url": "https://www.kucoin.com/announcement/en-world-premiere-saturn-strn-listed-on-kucoin-1?lang=en_US",
+   "date": "2026-12-09T04:05:00+00:00",
+   "category": "other",
+   "tickers": [
+    "STRN"
+   ],
+   "new": false
+  },
+  {
+   "exchange": "KuCoin",
+   "title": "OVERTAKE (TAKE) Listed on KuCoin",
+   "url": "https://www.kucoin.com/announcement/en-overtake-take-listed-on-kucoin?lang=en_US",
+   "date": "2026-12-09T02:08:00+00:00",
+   "category": "other",
+   "tickers": [
+    "TAKE"
+   ],
+   "new": false
+  },
+  {
+   "exchange": "KuCoin",
+   "title": "Permacast (PWT) Listed on KuCoin",
+   "url": "https://www.kucoin.com/announcement/en-permacast-pwt-listed-on-kucoin?lang=en_US",
+   "date": "2026-12-03T02:57:00+00:00",
+   "category": "other",
+   "tickers": [
+    "PWT"
+   ],
+   "new": false
+  },
+  {
+   "exchange": "KuCoin",
+   "title": "KuCoin Futures Will List Multiple Stock Index Perpetual Contracts (2026-12-02)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-list-multiple-stock-index-perpetual-contracts-2026-12-02?lang=en_US",
+   "date": "2026-12-02T06:14:00+00:00",
+   "category": "listing",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "KuCoin",
+   "title": "KuCoin Spot to List Tokenized Stocks: GOOGLX, SPYX, QQQX, SNDKX and MUX",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux?lang=en_US",
+   "date": "2026-12-01T03:27:00+00:00",
+   "category": "listing",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "KuCoin",
+   "title": "GAIB (GAIB) Listed on KuCoin",
+   "url": "https://www.kucoin.com/announcement/en-gaib-gaib-listed-on-kucoin?lang=en_US",
+   "date": "2026-11-27T03:38:00+00:00",
+   "category": "other",
+   "tickers": [
+    "GAIB"
+   ],
+   "new": false
+  },
+  {
+   "exchange": "KuCoin",
+   "title": "Kinetiq (KNTQ) Listed on KuCoin",
+   "url": "https://www.kucoin.com/announcement/en-kinetiq-kntq-listed-on-kucoin?lang=en_US",
+   "date": "2026-11-27T03:04:00+00:00",
+   "category": "other",
+   "tickers": [
+    "KNTQ"
+   ],
+   "new": false
+  },
+  {
+   "exchange": "KuCoin",
+   "title": "KuCoin Futures Will List Multiple Stock Index Perpetual Contracts (2026-11-25)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-list-multiple-stock-index-perpetual-contracts-2026-11-25?lang=en_US",
+   "date": "2026-11-25T10:42:00+00:00",
+   "category": "listing",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "KuCoin",
+   "title": "World Premiere: VerityAI (VERITY) Listed on KuCoin",
+   "url": "https://www.kucoin.com/announcement/en-world-premiere-verityai-verity-listed-on-kucoin?lang=en_US",
+   "date": "2026-11-25T08:17:00+00:00",
+   "category": "other",
+   "tickers": [
+    "VERITY"
+   ],
+   "new": false
+  },
+  {
+   "exchange": "KuCoin",
+   "title": "KuCoin Copy Trading Will List a Batch of Perpetual Contracts",
+   "url": "https://www.kucoin.com/announcement/kucoin-copy-trading-will-list-a-batch-of-perpetual-contracts?lang=en_US",
+   "date": "2026-11-20T14:16:00+00:00",
+   "category": "listing",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "KuCoin",
+   "title": "Anthropic xStock (ANTX) Listed on KuCoin",
+   "url": "https://www.kucoin.com/announcement/en-anthropic-xstock-antx-listed-on-kucoin?lang=en_US",
+   "date": "2026-11-20T11:04:00+00:00",
+   "category": "other",
+   "tickers": [
+    "ANTX"
+   ],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX to support VELODROME crypto migration",
+   "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
+   "date": "2026-10-23T10:30:10.619000+00:00",
+   "category": "other",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX will launch GRVT/USD for spot trading",
+   "url": "https://www.okx.com/en-us/help/okx-will-launch-grvt-usd-for-spot-trading",
+   "date": "2026-07-30T03:00:09.238000+00:00",
+   "category": "other",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX will launch AEON/USD for spot trading",
+   "url": "https://www.okx.com/en-us/help/okx-will-launch-aeon-usd-for-spot-trading",
+   "date": "2026-07-27T03:00:10.459000+00:00",
+   "category": "other",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX will launch CARDS/USD for spot trading",
+   "url": "https://www.okx.com/en-us/help/okx-will-launch-cards-usd-for-spot-trading",
+   "date": "2026-06-25T02:00:09.690000+00:00",
+   "category": "other",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX to list CARDS/USDT (Collector Crypt) for spot trading",
+   "url": "https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading",
+   "date": "2026-06-25T02:00:06.026000+00:00",
+   "category": "listing",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX will launch RE/USD for spot trading",
+   "url": "https://www.okx.com/en-us/help/okx-will-launch-re-usd-for-spot-trading",
+   "date": "2026-06-18T02:00:10.357000+00:00",
+   "category": "other",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX to list RE (Re) for spot trading and convert pre-market futures to standard perpetual futures",
+   "url": "https://www.okx.com/en-us/help/okx-to-list-re-re-for-spot-trading-and-convert-pre-market-futures-to-standard-perpetual-futures",
+   "date": "2026-06-18T02:00:10.269000+00:00",
+   "category": "premarket",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX completed TON token migration",
+   "url": "https://www.okx.com/en-us/help/okx-completed-ton-token-migration",
+   "date": "2026-06-17T07:30:05.838000+00:00",
+   "category": "other",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX will launch GRAM/USD for spot trading",
+   "url": "https://www.okx.com/en-us/help/okx-will-launch-gram-usd-for-spot-trading",
+   "date": "2026-06-17T07:30:05.331000+00:00",
+   "category": "other",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX to list IRYS/USDT (Irys) for spot trading",
+   "url": "https://www.okx.com/en-us/help/okx-to-list-irys-usdt-irys-for-spot-trading",
+   "date": "2026-05-27T05:00:13.753000+00:00",
+   "category": "listing",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX will launch IRYS/USD for spot trading",
+   "url": "https://www.okx.com/en-us/help/okx-will-launch-irys-usd-for-spot-trading",
+   "date": "2026-05-26T14:15:18.091000+00:00",
+   "category": "other",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX to list AI/USDT (Gensyn) for spot trading",
+   "url": "https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading",
+   "date": "2026-05-22T07:30:09.521000+00:00",
+   "category": "listing",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX will launch AI/USD for spot trading",
+   "url": "https://www.okx.com/en-us/help/okx-will-launch-ai-usd-for-spot-trading",
+   "date": "2026-05-22T07:30:09.271000+00:00",
+   "category": "other",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX will launch PROS/USD for spot trading",
+   "url": "https://www.okx.com/en-us/help/okx-will-launch-pros-usd-for-spot-trading",
+   "date": "2026-05-13T04:00:15.142000+00:00",
+   "category": "other",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX to list PROS/USDT (Pharos) for spot trading",
+   "url": "https://www.okx.com/en-us/help/okx-to-list-pros-usdt-pharos-for-spot-trading",
+   "date": "2026-05-13T04:00:10.127000+00:00",
+   "category": "listing",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX to list Pi for Spot Trading",
+   "url": "https://www.okx.com/en-us/help/okx-to-list-pi-for-spot-trading",
+   "date": "2026-05-07T04:40:11.848000+00:00",
+   "category": "listing",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX to list EDGE/USDT (edgeX) for spot trading",
+   "url": "https://www.okx.com/en-us/help/okx-to-list-edge-edgex-for-spot-trading",
+   "date": "2026-05-06T05:00:16.373000+00:00",
+   "category": "listing",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX will launch EDGE/USD for spot trading",
+   "url": "https://www.okx.com/en-us/help/okx-will-launch-edge-usd-for-spot-trading",
+   "date": "2026-05-06T05:00:14.841000+00:00",
+   "category": "other",
+   "tickers": [],
+   "new": false
+  },
+  {
+   "exchange": "OKX",
+   "title": "OKX will launch MEGA/USD for spot trading",
+   "url": "https://www.okx.com/en-us/help/okx-will-launch-mega-usd-for-spot-trading",
+   "date": "2026-04-30T10:15:09.125000+00:00",
+   "category": "other",
+   "tickers": [],
+   "new": false
+  }
+ ],
+ "polymarket": [
+  {
+   "title": "Metamask FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/metamask-fdv-above-one-day-after-launch",
+   "end": "2027-01-01T05:00:00Z",
+   "volume": 3537855.427866
+  },
+  {
+   "title": "Opensea FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/opensea-fdv-above-one-day-after-launch",
+   "end": "2027-01-01T05:00:00Z",
+   "volume": 7151972.759991
+  },
+  {
+   "title": "Ink FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/ink-fdv-above-one-day-after-launch",
+   "end": "2027-01-01T05:00:00Z",
+   "volume": 1394561.257714
+  },
+  {
+   "title": "Beezie FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/beezie-fdv-above-one-day-after-launch-20260804180933865",
+   "end": "2028-01-01T04:59:00Z",
+   "volume": 35356.706665
+  },
+  {
+   "title": "Variational FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/variational-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 5913250.029835
+  },
+  {
+   "title": "StandX FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/standx-fdv-above-one-day-after-launch",
+   "end": "2027-01-01T04:59:00Z",
+   "volume": 1883331.4551229998
+  },
+  {
+   "title": "Arc FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/arc-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 124880.579483
+  },
+  {
+   "title": "Tabi FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/tabi-fdv-above-one-day-after-launch",
+   "end": "2027-01-01T05:00:00Z",
+   "volume": 66012.917272
+  },
+  {
+   "title": "Multipli.fi FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/multiplifi-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 70488.320391
+  },
+  {
+   "title": "Ostium FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/ostium-fdv-above-one-day-after-launch",
+   "end": "2027-01-01T05:00:00Z",
+   "volume": 277824.860643
+  },
+  {
+   "title": "Base FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/base-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 977603.383087
+  },
+  {
+   "title": "Apyx FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/apyx-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 75002.150089
+  },
+  {
+   "title": "Abstract FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/abstract-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 665588.261417
+  },
+  {
+   "title": "Tuyo FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/tuyo-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 53468.410397
+  },
+  {
+   "title": "AlloX FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/allox-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T04:59:00Z",
+   "volume": 21530.135808
+  },
+  {
+   "title": "Relay FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/relay-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 60192.86472899999
+  },
+  {
+   "title": "Unit FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/unit-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 278075.09011
+  },
+  {
+   "title": "Hyperbeat FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/hyperbeat-fdv-above-one-day-after-launch",
+   "end": "2027-01-01T05:00:00Z",
+   "volume": 432483.754723
+  },
+  {
+   "title": "Betmoar FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/betmoar-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 41265.304744
+  },
+  {
+   "title": "Jumper FDV one day after launch?",
+   "url": "https://polymarket.com/event/jumper-fdv-above-one-day-after-launch",
+   "end": "2028-01-02T05:00:00Z",
+   "volume": 119263.415846
+  },
+  {
+   "title": "Valantis FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/valantis-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 26187.909586
+  },
+  {
+   "title": "Ethereal FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/ethereal-fdv-above-one-day-after-launch-774",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 98748.637298
+  },
+  {
+   "title": "Hotstuff FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/hotstuff-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 40929.962115
+  },
+  {
+   "title": "Hurupay FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/hurupay-fdv-above-one-day-after-launch",
+   "end": "2027-01-01T05:00:00Z",
+   "volume": 265602.132962
+  },
+  {
+   "title": "3Jane FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/3jane-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T05:00:00Z",
+   "volume": 34499.381763
+  }
+ ],
+ "raises": [],
+ "onchain": [
+  {
+   "chain": "solana",
+   "address": "35CfVPvjGSrYv4WRApTRFjSRznvpZwFCMNLuowGfpump",
+   "description": "The wacky world of VANTA.",
+   "url": "https://dexscreener.com/solana/35cfvpvjgsryv4wraptrfjsrznvpzwfcmnluowgfpump",
+   "links": [
+    "https://vantarobotics.xyz/",
+    "https://x.com/Vanta_Bot"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "Ad4GiamvTAVAzPhSfbx2wPmMZozvyNQPpipigx44pump",
+   "description": "",
+   "url": "https://dexscreener.com/solana/ad4giamvtavazphsfbx2wpmmzozvynqppipigx44pump",
+   "links": [
+    "https://x.com/dv3333333/status/2134552853846856149"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "BnENaLw9GNQJHr1MMUYR4DhVsAxMLMnEc8HnfiYGpump",
+   "description": "",
+   "url": "https://dexscreener.com/solana/bnenalw9gnqjhr1mmuyr4dhvsaxmlmnec8hnfiygpump",
+   "links": [
+    "https://santaclausrally.live",
+    "https://x.com/SantaRallyX"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "3W2DagDUmETnsujNTtw1nXRCFkJEoSznZspMXt5Cpump",
+   "description": "It's Officially LARPMAS!",
+   "url": "https://dexscreener.com/solana/3w2dagdumetnsujnttw1nxrcfkjeosznzspmxt5cpump",
+   "links": [
+    "https://x.com/KankiAlpha/status/2134546073167499752"
+   ]
+  },
+  {
+   "chain": "bsc",
+   "address": "0xF7323e2A84276c5f82E6CC5fE37362d89bF27777",
+   "description": "喜羊羊\n\n中国最受欢迎的羊",
+   "url": "https://dexscreener.com/bsc/0xf7323e2a84276c5f82e6cc5fe37362d89bf27777",
+   "links": [
+    "https://x.com/anah_SEP/status/2134546310573527220"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "GsuhvbhfQc9G5kdVLbYGrTatWkdwY4AziZxvVciSpump",
+   "description": "two antennae, zero thoughts, max signal.",
+   "url": "https://dexscreener.com/solana/gsuhvbhfqc9g5kdvlbygrtatwkdwy4azizxvvcispump",
+   "links": [
+    "https://instarpepe.site",
+    "https://x.com/instarpepe"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "4AAZxBDv1cs5Eo6srhu73ZhW4kiYU5B98KLeagm4pump",
+   "description": "An economy of autonomous minds, built to reach orbit.",
+   "url": "https://dexscreener.com/solana/4aazxbdv1cs5eo6srhu73zhw4kiyu5b98kleagm4pump",
+   "links": [
+    "https://getspore.fun/",
+    "https://x.com/getsporefun"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "3VuvNb9pKoFRQgCwSrfmAgDAa99EySTAJEPGfHKGETCH",
+   "description": "We have the opportunity to do something really cool here. Monero has a wallet on their website to recieve BTC, we can redirect all feees to them through ETCHY a",
+   "url": "https://dexscreener.com/solana/3vuvnb9pkofrqgcwsrfmagdaa99eystajepgfhkgetch",
+   "links": [
+    "https://web.getmonero.org/get-started/contributing/",
+    "https://x.com/onlyd1g1ts/status/2134534823955828872"
+   ]
+  },
+  {
+   "chain": "robinhood",
+   "address": "0x939167f9AC61DEe46d98225C9C479129E992B4bF",
+   "description": "The first marketplace for Agent NFTs. Mint, run and trade AI agents you actually own. Skill inside, API included. Built on Robinhood.",
+   "url": "https://dexscreener.com/robinhood/0x939167f9ac61dee46d98225c9c479129e992b4bf",
+   "links": [
+    "https://agentfi.lol",
+    "https://agentfi.lol/docs",
+    "https://x.com/agentfimarket"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "7MCeh21JUiStheLGrRUdsU7Z2BHbmRB1rPqRDemXKos4",
+   "description": "The marketplace for AI influencers. Create, tokenize, and monetize digital personalities.",
+   "url": "https://dexscreener.com/solana/7mceh21juisthelgrrudsu7z2bhbmrb1rpqrdemxkos4",
+   "links": [
+    "https://persona.family/",
+    "https://x.com/personafam"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump",
+   "description": "",
+   "url": "https://dexscreener.com/solana/28xjwzcxzzq8fproxggpimqeuezj6w3lun1sv1vdpump",
+   "links": [
+    "https://rogents.fun",
+    "https://x.com/RogentsFunn"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "7CoHYmreUpTLEL4Sif2AU72gk21UMeSGQnaYaxRUpump",
+   "description": "",
+   "url": "https://dexscreener.com/solana/7cohymreuptlel4sif2au72gk21umesgqnayaxrupump",
+   "links": [
+    "https://santaclausrally.live",
+    "https://x.com/SantaRallyX"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "8fLtG6bFVb8bdEENJQHyBKfMGsrbciEabXnwLeBDpump",
+   "description": "launch mathematically \"perfect\" memecoins.",
+   "url": "https://dexscreener.com/solana/8fltg6bfvb8bdeenjqhybkfmgsrbcieabxnwlebdpump",
+   "links": [
+    "https://fibonacci.cash/",
+    "https://x.com/fibonaccicash"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "FPUUYU5sdC6ynqM6JiefZe5CtZArPce2xVVM3Duepump",
+   "description": "WUF",
+   "url": "https://dexscreener.com/solana/fpuuyu5sdc6ynqm6jiefze5ctzarpce2xvvm3duepump",
+   "links": [
+    "https://x.com/riskbetz/status/2134518349229179004?a=0Fc9BI84WwV3_RibuRs&s=20"
+   ]
+  },
+  {
+   "chain": "ethereum",
+   "address": "0x196Baa0913EC546E06678C21991ba936E44177C7",
+   "description": "Elon Musk is back in Path of Exile 2, this time playing a new character called UltimateWarTheFourth / $Ultimate",
+   "url": "https://dexscreener.com/ethereum/0x196baa0913ec546e06678c21991ba936e44177c7",
+   "links": [
+    "https://x.com/JetMatrixCrypto/status/2134446912572907579",
+    "https://t.me/UltimateWarTheFourth"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "9f9vSV5U2yXmJJFuYBM46jqCKMBpcMgmmMLhkfAUpump",
+   "description": "",
+   "url": "https://dexscreener.com/solana/9f9vsv5u2yxmjjfuybm46jqckmbpcmgmmmlhkfaupump",
+   "links": [
+    "https://x.com/Bud41_/status/2134504052088041955"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "kjAxFyhtxXBGta23GEpsccgjo5rKSpytrPMXLEwpump",
+   "description": "vader \n\nzach the quant who made DMR just bought his dog vader !\n\nall fees to him he will never sell them",
+   "url": "https://dexscreener.com/solana/kjaxfyhtxxbgta23gepsccgjo5rkspytrpmxlewpump",
+   "links": [
+    "https://x.com/deadmanrolln/status/2119657540871192813?a=W98eZwltuKQq70p_ScY&s=46"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump",
+   "description": "",
+   "url": "https://dexscreener.com/solana/3rfbrpbdwpxtqhsqsvtqcegrwnrpchpo5rzjwny9pump",
+   "links": [
+    "https://nosaas.fun/",
+    "https://x.com/nosaasX"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "HkiKfCsRu9QHV5jdBHfjsUZE5Sz2wU1MVdRTDBmGpump",
+   "description": "",
+   "url": "https://dexscreener.com/solana/hkikfcsru9qhv5jdbhfjsuze5sz2wu1mvdrtdbmgpump",
+   "links": [
+    "https://x.com/gentledev3312/status/2134504052088041955"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "6tR5e5QNgWbGoxCeHR4nCTLJaYWR9JBfhQLAsKZEUMcu",
+   "description": "",
+   "url": "https://dexscreener.com/solana/6tr5e5qngwbgoxcehr4nctljaywr9jbfhqlaskzeumcu",
+   "links": [
+    "https://glorptoken.com",
+    "https://x.com/Glorp_Fun"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "EFSRqo8rRqCiHe7RiJ6q4WxrznD6TGuDETwbH9Kppump",
+   "description": "",
+   "url": "https://dexscreener.com/solana/efsrqo8rrqcihe7rij6q4wxrznd6tgudetwbh9kppump",
+   "links": [
+    "https://runeroute.fun/",
+    "https://x.com/runeroute"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump",
+   "description": "Merry dogemas to everyone still holding the gift bag",
+   "url": "https://dexscreener.com/solana/6ftgofvgamyyajvnn6m5r5rvqnnffhbhcsfcx2sopump",
+   "links": [
+    "https://thedogemas.site",
+    "https://x.com/thedogemas"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "34sj68B5ZheVuL33HWGjF2ynZcLexPvhsL9TFi1spump",
+   "description": "",
+   "url": "https://dexscreener.com/solana/34sj68b5zhevul33hwgjf2ynzclexpvhsl9tfi1spump",
+   "links": [
+    "https://x.com/6fighell/status/2129261860775952686"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump",
+   "description": "launch coins that come to life",
+   "url": "https://dexscreener.com/solana/4kubi5kcywtfbjrpnzk1kgiygply86ejktuafwz9pump",
+   "links": [
+    "https://vivariumllm.com/",
+    "https://x.com/vivariumllm"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "9kennfeFwioTFg22s4N1yca2hvPVuCEmoejZRRwjTRMP",
+   "description": "",
+   "url": "https://dexscreener.com/solana/9kennfefwiotfg22s4n1yca2hvpvucemoejzrrwjtrmp",
+   "links": [
+    "https://trumpmas.lol/",
+    "https://t.me/TRUMPMASpf",
+    "https://x.com/TRUMPMASpf"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "A44FHtqiigvt6jJVW4oxfXhdN4Moio44WzmY7hfbpump",
+   "description": "AutoZone food trend",
+   "url": "https://dexscreener.com/solana/a44fhtqiigvt6jjvw4oxfxhdn4moio44wzmy7hfbpump",
+   "links": [
+    "https://autozone.meme/",
+    "https://x.com/search?q=autozone&src=typed_query&f=top"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "Ap4SBybBkkGmFsSJef2CLyq9CGbCQHiHRQTXXoT4ETCH",
+   "description": "",
+   "url": "https://dexscreener.com/solana/ap4sbybbkkgmfssjef2clyq9cgbcqhihrqtxxot4etch",
+   "links": [
+    "https://etchy.fun/rune/Ap4SBybBkkGmFsSJef2CLyq9CGbCQHiHRQTXXoT4ETCH",
+    "https://x.com/Lolcatpf"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "G4GfEaAMwGcmbfeaYxTGQCJLCy4WxFfLTMdXh6ieZUNE",
+   "description": "The first launchpad for Zero EVM, built for Solana speed.\nBuilt on Zero EVM by @LayerZero_Core",
+   "url": "https://dexscreener.com/solana/g4gfeaamwgcmbfeayxtgqcjlcy4wxffltmdxh6iezune",
+   "links": [
+    "https://zunes.fun/",
+    "https://zunes.fun/docs",
+    "https://x.com/zunesdotfun"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn",
+   "description": "LIVE on Pumpfun 24/7 pushing $DOGEMAS with the goal of reaching millions.\n\nI'll be using creator fees to market the coin through X promotions, paid ads and othe",
+   "url": "https://dexscreener.com/solana/dogemasghwnxeez1dzzy9v7dm5eqs5dfyb1ipzrjxdgn",
+   "links": [
+    "https://dogemas.live/",
+    "https://x.com/PumpFun711/status/2134481064898789874",
+    "https://t.me/Dogemas_Solana"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "76m1xzM2osoTsSLHV9gJz9NRHtwneG56iguEJerqpump",
+   "description": "",
+   "url": "https://dexscreener.com/solana/76m1xzm2osotsslhv9gjz9nrhtwneg56iguejerqpump",
+   "links": [
+    "https://stevetheminecraftdev.fun",
+    "https://x.com/MNCFTSteve/status/2134478719846900067?a=gV79mzkAiNn5MFkoXvk&s=20"
+   ]
+  }
+ ]
+}
