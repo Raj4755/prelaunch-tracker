@@ -52,17 +52,19 @@ footer{max-width:1000px;margin:0 auto;padding:0 16px 40px;color:var(--mut);font-
   <div id="list"></div>
   <div class="status" id="status"></div>
 </main>
-<footer>Data public APIs se roz auto-update hota hai: exchange announcements, DefiLlama raises, Polymarket, DexScreener. Koi source fail ho to niche uska status dikhta hai.</footer>
+<footer>Data public APIs se roz auto-update hota hai: Polymarket, exchange announcements, DefiLlama new protocols, DexScreener. Koi source fail ho to niche uska status dikhta hai.</footer>
 
 <script>
 var TABS=[
+ {id:"polymarket",label:"Upcoming token launches"},
  {id:"listings",label:"Listings & Pre-market"},
- {id:"polymarket",label:"Pre-launch markets"},
- {id:"raises",label:"New funding"},
+ {id:"protocols",label:"New DeFi protocols"},
  {id:"onchain",label:"On-chain new (high risk)"}
 ];
 var CATS=[["all","All"],["premarket","Pre-market"],["airdrop","Airdrop / Launchpool"],["listing","Listings"],["futures","Futures"],["other","Other"]];
-var D=null, tab="listings", cat="all", q="";
+var D=null, tab="polymarket", cat="all", q="";
+function recent(x){var t=new Date(x.date).getTime();return !isNaN(t)&&(Date.now()-t)<14*864e5}
+function fmtTvl(v){v=Number(v);if(!v)return"TVL n/a";if(v>=1e6)return"TVL $"+(v/1e6).toFixed(1)+"M";if(v>=1e3)return"TVL $"+(v/1e3).toFixed(0)+"K";return"TVL $"+Math.round(v)}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function safeUrl(u){return /^https?:\/\//i.test(u||"")?u:"#"}
 function fmtDate(s){if(!s)return"";var d=new Date(s);if(isNaN(d))return"";return d.toLocaleString(undefined,{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"})}
@@ -91,13 +93,13 @@ function rowListing(x){
 function rowPoly(x){
   var vol=x.volume?"Vol $"+Math.round(Number(x.volume)).toLocaleString():"";
   return '<div class="row"><div><div class="t"><a href="'+esc(safeUrl(x.url))+'" target="_blank" rel="noopener">'+esc(x.title)+'</a></div>'+
-  '<div class="meta">Market expectation (FDV) on Polymarket</div></div><div class="right">'+badge("b-premarket","expectation")+'<div class="meta" style="justify-content:flex-end">'+esc(vol)+(x.end?" | ends "+esc(fmtDate(x.end)):"")+'</div></div></div>';
+  '<div class="meta">Token abhi launch nahi hua. Polymarket par log FDV ka andaza laga rahe hain.</div></div><div class="right">'+badge("b-premarket","not launched")+'<div class="meta" style="justify-content:flex-end">'+esc(vol)+'</div></div></div>';
 }
-function rowRaise(x){
-  var amt=x.amount_m?("$"+x.amount_m+"M"):"n/a";
+function rowProto(x){
+  var tok=x.no_token?badge("b-premarket","NO TOKEN YET"):badge("",x.symbol||"token");
   return '<div class="row"><div><div class="t">'+(x.url?'<a href="'+esc(safeUrl(x.url))+'" target="_blank" rel="noopener">'+esc(x.name)+'</a>':esc(x.name))+'</div>'+
-  '<div class="meta">'+esc(x.sector||"")+(x.leads&&x.leads.length?" | Lead: "+esc(x.leads.slice(0,3).join(", ")):"")+(x.chains&&x.chains.length?" | "+esc(x.chains.slice(0,3).join(", ")):"")+'</div></div>'+
-  '<div class="right">'+badge("b-listing",x.round||"round")+" "+badge("",amt)+'<div class="meta" style="justify-content:flex-end">'+esc(fmtDate(x.date))+'</div></div></div>';
+  '<div class="meta">'+esc(x.category||"")+(x.chains&&x.chains.length?" | "+esc(x.chains.join(", ")):"")+" | "+esc(fmtTvl(x.tvl))+'</div></div>'+
+  '<div class="right">'+tok+'<div class="meta" style="justify-content:flex-end">added '+esc(fmtDate(x.date))+'</div></div></div>';
 }
 function rowChain(x){
   return '<div class="row"><div><div class="t"><a href="'+esc(safeUrl(x.url))+'" target="_blank" rel="noopener">'+esc(short(x.address))+'</a></div>'+
@@ -112,13 +114,13 @@ function render(){
     if(!match(txt))return;
     if(tab==="listings"&&cat!=="all"&&x.category!==cat)return;
     n++;
-    html+= tab==="listings"?rowListing(x): tab==="polymarket"?rowPoly(x): tab==="raises"?rowRaise(x): rowChain(x);
+    html+= tab==="listings"?rowListing(x): tab==="polymarket"?rowPoly(x): tab==="protocols"?rowProto(x): rowChain(x);
   });
-  if(tab==="listings"){ // pre-market first
+  if(tab==="listings"){ // fresh pre-market (last 14 days) and NEW first
     var pre="",rest="";
     items.forEach(function(x){
       if(!match(JSON.stringify(x))||(cat!=="all"&&x.category!==cat))return;
-      var h=rowListing(x);if(x.category==="premarket"||x.new)pre+=h;else rest+=h;
+      var h=rowListing(x);if((x.category==="premarket"&&recent(x))||x.new)pre+=h;else rest+=h;
     });
     html=pre+rest;
   }
