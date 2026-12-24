@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:18:53.495509+00:00",
+ "updated": "2026-12-24T02:20:52.925476+00:00",
  "status": {
   "Binance": {
    "ok": true,
@@ -18,7 +18,7 @@
   },
   "KuCoin": {
    "ok": true,
-   "count": 16,
+   "count": 17,
    "error": null
   },
   "Polymarket": {
@@ -38,6 +38,17 @@
   }
  },
  "listings": [
+  {
+   "exchange": "KuCoin",
+   "title": "World Premiere: NewEra (NEA) Listed on KuCoin",
+   "url": "https://www.kucoin.com/announcement/en-world-premiere-newera-nea-listed-on-kucoin?lang=en_US",
+   "date": "2026-12-23T03:55:00+00:00",
+   "category": "listing",
+   "tickers": [
+    "NEA"
+   ],
+   "new": true
+  },
   {
    "exchange": "KuCoin",
    "title": "Power Protocol (POWER) Listed on KuCoin",
@@ -391,7 +402,7 @@
    "date": null,
    "category": "listing",
    "tickers": [],
-   "new": true
+   "new": false
   },
   {
    "exchange": "Binance",
@@ -400,7 +411,7 @@
    "date": null,
    "category": "other",
    "tickers": [],
-   "new": true
+   "new": false
   },
   {
    "exchange": "Binance",
@@ -578,49 +589,49 @@
    "title": "Opensea FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/opensea-fdv-above-one-day-after-launch",
    "end": "2027-01-01T05:00:00Z",
-   "volume": 7155589.669813
+   "volume": 7164262.207418
   },
   {
    "title": "Variational FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/variational-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 6036357.30693
+   "volume": 6088300.050072
   },
   {
    "title": "Metamask FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/metamask-fdv-above-one-day-after-launch",
    "end": "2027-01-01T05:00:00Z",
-   "volume": 3555191.161624
+   "volume": 3555295.109124
   },
   {
    "title": "StandX FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/standx-fdv-above-one-day-after-launch",
    "end": "2027-01-01T04:59:00Z",
-   "volume": 1883759.1562299998
+   "volume": 1884238.24623
   },
   {
    "title": "Ink FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/ink-fdv-above-one-day-after-launch",
    "end": "2027-01-01T05:00:00Z",
-   "volume": 1430106.340929
+   "volume": 1438519.481596
   },
   {
    "title": "Base FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/base-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 982628.30395
+   "volume": 983360.603226
   },
   {
    "title": "Abstract FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/abstract-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 666846.108894
+   "volume": 667024.648894
   },
   {
    "title": "Reya FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/reya-fdv-above-one-day-after-launch",
    "end": "2027-01-01T04:59:00Z",
-   "volume": 616288.253718
+   "volume": 617449.913718
   },
   {
    "title": "Papertrade FDV above ___ one day after launch?",
@@ -632,49 +643,49 @@
    "title": "Felix FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/felix-fdv-above-one-day-after-launch",
    "end": "2027-01-01T04:59:00Z",
-   "volume": 452907.30427200004
+   "volume": 452910.504272
   },
   {
    "title": "Hyperbeat FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/hyperbeat-fdv-above-one-day-after-launch",
    "end": "2027-01-01T05:00:00Z",
-   "volume": 432760.64472299995
+   "volume": 433095.484723
   },
   {
    "title": "Ostium FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/ostium-fdv-above-one-day-after-launch",
    "end": "2027-01-01T05:00:00Z",
-   "volume": 282043.195784
+   "volume": 282063.195784
   },
   {
    "title": "Unit FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/unit-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 278318.11693
+   "volume": 278323.11693
   },
   {
    "title": "Hurupay FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/hurupay-fdv-above-one-day-after-launch",
    "end": "2027-01-01T05:00:00Z",
-   "volume": 265915.432962
+   "volume": 265978.432962
   },
   {
    "title": "Pacifica FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/pacifica-fdv-above-one-day-after-launch",
    "end": "2027-01-01T05:00:00Z",
-   "volume": 246440.420091
+   "volume": 247211.57622
   },
   {
    "title": "Printr FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/printr-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 238322.778213
+   "volume": 238447.279233
   },
   {
    "title": "Theo FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/theo-fdv-above-one-day-after-launch",
    "end": "2027-01-01T05:00:00Z",
-   "volume": 234776.497028
+   "volume": 235183.956861
   },
   {
    "title": "Probable FDV above ___ one day after launch?",
@@ -686,13 +697,13 @@
    "title": "Jumper FDV one day after launch?",
    "url": "https://polymarket.com/event/jumper-fdv-above-one-day-after-launch",
    "end": "2028-01-02T05:00:00Z",
-   "volume": 132542.457862
+   "volume": 136660.274063
   },
   {
    "title": "Arc FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/arc-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 126548.262896
+   "volume": 127597.534333
   },
   {
    "title": "Surf FDV above ___ one day after launch?",
@@ -704,13 +715,13 @@
    "title": "Ethereal FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/ethereal-fdv-above-one-day-after-launch-774",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 100021.555665
+   "volume": 100022.985665
   },
   {
    "title": "Ventuals FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/ventuals-fdv-above-one-day-after-launch",
    "end": "2027-01-01T05:00:00Z",
-   "volume": 92540.528281
+   "volume": 92550.528281
   },
   {
    "title": "Apyx FDV above ___ one day after launch?",
@@ -722,37 +733,37 @@
    "title": "Multipli.fi FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/multiplifi-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 70763.478169
+   "volume": 71103.048435
   },
   {
    "title": "HUDL FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/huddle-fdv-above-one-day-after-launch-864",
    "end": "2027-01-01T05:00:00Z",
-   "volume": 70206.165916
+   "volume": 70270.345916
   },
   {
    "title": "MagicBlock FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/magicblock-fdv-above-one-day-after-launch",
    "end": "2027-01-01T05:00:00Z",
-   "volume": 69419.749691
+   "volume": 69434.76969100001
   },
   {
    "title": "GMGN FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/gmgn-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 68109.208787
+   "volume": 68214.678787
   },
   {
    "title": "Tabi FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/tabi-fdv-above-one-day-after-launch",
    "end": "2027-01-01T05:00:00Z",
-   "volume": 66012.917272
+   "volume": 66208.456745
   },
   {
    "title": "QFEX FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/qfex-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 62029.022398
+   "volume": 62165.710046
   },
   {
    "title": "Relay FDV above ___ one day after launch?",
@@ -764,13 +775,13 @@
    "title": "Makina FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/makina-fdv-above-one-day-after-launch",
    "end": "2027-01-01T05:00:00Z",
-   "volume": 59484.798055
+   "volume": 59664.767721
   },
   {
    "title": "Dreamcash FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/dreamcash-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 58363.445244
+   "volume": 58717.14894800001
   },
   {
    "title": "Tuyo FDV above ___ one day after launch?",
@@ -782,19 +793,19 @@
    "title": "Betmoar FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/betmoar-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 41266.314744
+   "volume": 41359.254744
   },
   {
    "title": "Hotstuff FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/hotstuff-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 41094.248736
+   "volume": 41110.248736
   },
   {
    "title": "Tori Finance FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/tori-finance-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 40887.623533
+   "volume": 41066.025316
   },
   {
    "title": "Perena FDV above ___ one day after launch?",
@@ -812,7 +823,7 @@
    "title": "3Jane FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/3jane-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 34499.381763
+   "volume": 34504.661763000004
   },
   {
    "title": "Neutrl FDV above ___ one day after launch?",
@@ -830,25 +841,25 @@
    "title": "TownSquare FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/townsquare-fdv-above-one-day-after-launch-20260720191919468",
    "end": "2028-01-01T04:59:00Z",
-   "volume": 26633.579678
+   "volume": 26677.159678
   },
   {
    "title": "Valantis FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/valantis-fdv-above-one-day-after-launch",
    "end": "2028-01-01T05:00:00Z",
-   "volume": 26491.756482
+   "volume": 26494.976482000002
+  },
+  {
+   "title": "AlloX FDV above ___ one day after launch?",
+   "url": "https://polymarket.com/event/allox-fdv-above-one-day-after-launch",
+   "end": "2028-01-01T04:59:00Z",
+   "volume": 23075.131989
   },
   {
    "title": "Linera FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/linera-fdv-above-one-day-after-launch",
    "end": "2028-01-01T04:59:00Z",
    "volume": 22620.917305
-  },
-  {
-   "title": "AlloX FDV above ___ one day after launch?",
-   "url": "https://polymarket.com/event/allox-fdv-above-one-day-after-launch",
-   "end": "2028-01-01T04:59:00Z",
-   "volume": 22575.358189
   },
   {
    "title": "Decibel FDV above ___ one day after launch?",
@@ -866,7 +877,7 @@
    "title": "Canza FDV above ___ one day after launch?",
    "url": "https://polymarket.com/event/canza-fdv-above-one-day-after-launch",
    "end": "2028-01-01T04:59:00Z",
-   "volume": 11471.572388999999
+   "volume": 11622.055232
   },
   {
    "title": "Fuse Energy FDV above ___ one day after launch?",
@@ -876,6 +887,96 @@
   }
  ],
  "protocols": [
+  {
+   "name": "SignoSwap",
+   "category": "Dexs",
+   "chains": [
+    "Polygon"
+   ],
+   "tvl": 203.5333074079774,
+   "no_token": false,
+   "symbol": "SING",
+   "date": "2026-12-23T23:42:03+00:00",
+   "url": ""
+  },
+  {
+   "name": "UserVault",
+   "category": "Liquidity Manager",
+   "chains": [
+    "Elysium Kinetiq",
+    "Robinhood Chain",
+    "Binance"
+   ],
+   "tvl": 7291.736805530301,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-23T19:12:32+00:00",
+   "url": ""
+  },
+  {
+   "name": "HyperPodium Perps",
+   "category": "Interface",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-23T18:32:20+00:00",
+   "url": ""
+  },
+  {
+   "name": "KrakinK",
+   "category": "Launchpad",
+   "chains": [
+    "Ink"
+   ],
+   "tvl": 146.7904745895312,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-23T17:49:16+00:00",
+   "url": ""
+  },
+  {
+   "name": "Octopad DEX Aggregator",
+   "category": "DEX Aggregator",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-23T17:41:07+00:00",
+   "url": ""
+  },
+  {
+   "name": "GROM Bridge Aggregator",
+   "category": "Bridge Aggregator",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-23T17:34:10+00:00",
+   "url": ""
+  },
+  {
+   "name": "toroSOL",
+   "category": "Liquid Staking",
+   "chains": [
+    "Solana"
+   ],
+   "tvl": 1196.9339254248564,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-23T05:41:14+00:00",
+   "url": ""
+  },
+  {
+   "name": "veX",
+   "category": "NFT Marketplace",
+   "chains": [],
+   "tvl": null,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-23T04:20:48+00:00",
+   "url": "https://ve.exchange"
+  },
   {
    "name": "SPDR",
    "category": "Staking Pool",
@@ -894,7 +995,7 @@
    "chains": [
     "Solana"
    ],
-   "tvl": 186.05771446595466,
+   "tvl": 184.4825625085526,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-22T18:37:42+00:00",
@@ -906,7 +1007,7 @@
    "chains": [
     "Pulse"
    ],
-   "tvl": 65617.91020981931,
+   "tvl": 66202.36491830557,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-22T17:48:40+00:00",
@@ -918,7 +1019,7 @@
    "chains": [
     "Hyperliquid L1"
    ],
-   "tvl": 181752.46737178278,
+   "tvl": 110078.5891695968,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-22T17:46:05+00:00",
@@ -935,12 +1036,24 @@
    "url": ""
   },
   {
+   "name": "Trench Launchpad",
+   "category": "Launchpad",
+   "chains": [
+    "Pulse"
+   ],
+   "tvl": 2089.4304298726424,
+   "no_token": true,
+   "symbol": null,
+   "date": "2026-12-22T17:39:53+00:00",
+   "url": ""
+  },
+  {
    "name": "Trench Locker",
    "category": "Token Locker",
    "chains": [
     "Pulse"
    ],
-   "tvl": 783.0656598376994,
+   "tvl": 818.9629544523441,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-22T17:39:53+00:00",
@@ -952,19 +1065,7 @@
    "chains": [
     "Pulse"
    ],
-   "tvl": 1.7691104773700386,
-   "no_token": true,
-   "symbol": null,
-   "date": "2026-12-22T17:39:53+00:00",
-   "url": ""
-  },
-  {
-   "name": "Trench Launchpad",
-   "category": "Launchpad",
-   "chains": [
-    "Pulse"
-   ],
-   "tvl": 0.19887862936250394,
+   "tvl": 1.790421850583736,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-22T17:39:53+00:00",
@@ -986,7 +1087,7 @@
    "chains": [
     "Ethereum"
    ],
-   "tvl": 1221021.7262829356,
+   "tvl": 1132202.872530693,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-22T17:16:45+00:00",
@@ -1018,7 +1119,7 @@
    "chains": [
     "Ink"
    ],
-   "tvl": 10712514.702215863,
+   "tvl": 10552829.162450057,
    "no_token": false,
    "symbol": "avkBTC",
    "date": "2026-12-22T02:42:20+00:00",
@@ -1050,7 +1151,7 @@
    "chains": [
     "Robinhood Chain"
    ],
-   "tvl": 11834.89111,
+   "tvl": 13829.184038,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-21T18:32:59+00:00",
@@ -1062,7 +1163,7 @@
    "chains": [
     "Ink"
    ],
-   "tvl": 1023.8849231152844,
+   "tvl": 1047.4330446867493,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-21T18:28:07+00:00",
@@ -1099,12 +1200,12 @@
    "url": ""
   },
   {
-   "name": "Octopad",
+   "name": "Octopad Launchpad",
    "category": "Launchpad",
    "chains": [
     "Ink"
    ],
-   "tvl": 8.298126474142764,
+   "tvl": 8.299839129642544,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-21T18:21:43+00:00",
@@ -1126,7 +1227,7 @@
    "chains": [
     "Kadena"
    ],
-   "tvl": 46.064056494790044,
+   "tvl": 48.449480827116595,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-21T17:41:53+00:00",
@@ -1148,7 +1249,7 @@
    "chains": [
     "Robinhood Chain"
    ],
-   "tvl": 10986.6694591764,
+   "tvl": 8986.357903661692,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-21T00:27:32+00:00",
@@ -1160,7 +1261,7 @@
    "chains": [
     "Starknet"
    ],
-   "tvl": 3.371927199926344,
+   "tvl": 3.307535916807784,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-19T18:11:53+00:00",
@@ -1172,11 +1273,11 @@
    "chains": [
     "Ethereum"
    ],
-   "tvl": 40232.43038136042,
+   "tvl": 40068.1743138376,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-19T16:27:15+00:00",
-   "url": "https://app.gala.com/"
+   "url": ""
   },
   {
    "name": "DI Check-in",
@@ -1215,7 +1316,7 @@
     "Elysium Kinetiq",
     "Hyperliquid L1"
    ],
-   "tvl": 51.235433774846044,
+   "tvl": 50.17322355013115,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-19T04:27:21+00:00",
@@ -1227,7 +1328,7 @@
    "chains": [
     "Elysium Kinetiq"
    ],
-   "tvl": 3.362806560254371,
+   "tvl": 3.4192438933630385,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-19T04:27:21+00:00",
@@ -1261,7 +1362,7 @@
    "chains": [
     "Algorand"
    ],
-   "tvl": 4635.2134743592715,
+   "tvl": 4533.291276402947,
    "no_token": false,
    "symbol": "QWOOP",
    "date": "2026-12-19T04:03:43+00:00",
@@ -1273,7 +1374,7 @@
    "chains": [
     "Base"
    ],
-   "tvl": 191811.5556121991,
+   "tvl": 189803.18920451574,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-19T03:59:55+00:00",
@@ -1355,7 +1456,7 @@
    "chains": [
     "Base"
    ],
-   "tvl": 636.9952278479288,
+   "tvl": 631.435834794746,
    "no_token": false,
    "symbol": "SAABFI",
    "date": "2026-12-18T20:43:58+00:00",
@@ -1369,7 +1470,7 @@
     "Ethereum",
     "Binance"
    ],
-   "tvl": 13036443.97015993,
+   "tvl": 13125191.125052592,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-18T17:02:18+00:00",
@@ -1383,7 +1484,7 @@
     "Arbitrum",
     "Base"
    ],
-   "tvl": 1962453.478580851,
+   "tvl": 1980251.3884981698,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-18T17:02:18+00:00",
@@ -1455,7 +1556,7 @@
    "chains": [
     "Bittensor"
    ],
-   "tvl": 15665807.470966643,
+   "tvl": 16152841.630234437,
    "no_token": false,
    "symbol": "VANTA",
    "date": "2026-12-17T21:28:05+00:00",
@@ -1467,7 +1568,7 @@
    "chains": [
     "Robinhood Chain"
    ],
-   "tvl": 780.7493910692436,
+   "tvl": 780.8346386371776,
    "no_token": false,
    "symbol": "PROSPECT",
    "date": "2026-12-17T03:16:44+00:00",
@@ -1479,7 +1580,7 @@
    "chains": [
     "Ethereum"
    ],
-   "tvl": 229248551.30403996,
+   "tvl": 229309288.21147108,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-17T03:12:34+00:00",
@@ -1491,7 +1592,7 @@
    "chains": [
     "Kadena"
    ],
-   "tvl": 864.5181441245451,
+   "tvl": 909.2871630442255,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-17T03:11:29+00:00",
@@ -1505,7 +1606,7 @@
     "Ripple",
     "Tron"
    ],
-   "tvl": 2167465.60785073,
+   "tvl": 2155057.1501235743,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-17T03:09:46+00:00",
@@ -1527,7 +1628,7 @@
    "chains": [
     "Elysium Kinetiq"
    ],
-   "tvl": 4.747551869047529,
+   "tvl": 4.805555934173548,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-16T10:13:14+00:00",
@@ -1540,7 +1641,7 @@
     "Anubis",
     "Polygon"
    ],
-   "tvl": 163422.66326132207,
+   "tvl": 124518.31585507486,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-16T01:12:19+00:00",
@@ -1562,7 +1663,7 @@
    "chains": [
     "Base"
    ],
-   "tvl": 268476.4218685449,
+   "tvl": 245930.84160669422,
    "no_token": false,
    "symbol": "QUADRA",
    "date": "2026-12-15T23:38:17+00:00",
@@ -1574,7 +1675,7 @@
    "chains": [
     "Solana"
    ],
-   "tvl": 2063.6785551002354,
+   "tvl": 1761.5549464763276,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-15T23:27:20+00:00",
@@ -1586,7 +1687,7 @@
    "chains": [
     "Binance"
    ],
-   "tvl": 383562.80046390695,
+   "tvl": 385189.77207121014,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-15T17:24:51+00:00",
@@ -1608,7 +1709,7 @@
    "chains": [
     "Hyperliquid L1"
    ],
-   "tvl": 8051582.0395926945,
+   "tvl": 8200545.34257438,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-15T17:04:56+00:00",
@@ -1640,7 +1741,7 @@
    "chains": [
     "Binance"
    ],
-   "tvl": 2005971.7269778338,
+   "tvl": 2106422.2284403625,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-15T14:13:51+00:00",
@@ -1662,7 +1763,7 @@
    "chains": [
     "Robinhood Chain"
    ],
-   "tvl": 247.63070971384536,
+   "tvl": 252.6611475131015,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-15T03:43:17+00:00",
@@ -1674,400 +1775,306 @@
    "chains": [
     "Cronos"
    ],
-   "tvl": 1388.9062965173594,
+   "tvl": 1390.8936894974217,
    "no_token": true,
    "symbol": null,
    "date": "2026-12-15T03:12:49+00:00",
-   "url": ""
-  },
-  {
-   "name": "ApexL4",
-   "category": "Interface",
-   "chains": [],
-   "tvl": null,
-   "no_token": true,
-   "symbol": null,
-   "date": "2026-12-15T03:05:05+00:00",
-   "url": "https://apexl4.trade"
-  },
-  {
-   "name": "Planemo Trading",
-   "category": "Interface",
-   "chains": [],
-   "tvl": null,
-   "no_token": true,
-   "symbol": null,
-   "date": "2026-12-15T02:47:57+00:00",
-   "url": ""
-  },
-  {
-   "name": "MNX",
-   "category": "Derivatives",
-   "chains": [
-    "MegaETH"
-   ],
-   "tvl": 1596908.213929256,
-   "no_token": true,
-   "symbol": null,
-   "date": "2026-12-15T02:46:06+00:00",
-   "url": ""
-  },
-  {
-   "name": "XClear",
-   "category": "Derivatives",
-   "chains": [
-    "Binance"
-   ],
-   "tvl": 5503.494189911284,
-   "no_token": true,
-   "symbol": null,
-   "date": "2026-12-15T02:44:44+00:00",
-   "url": ""
-  },
-  {
-   "name": "AssetClaw Swap",
-   "category": "DEX Aggregator",
-   "chains": [],
-   "tvl": null,
-   "no_token": true,
-   "symbol": null,
-   "date": "2026-12-15T02:42:55+00:00",
-   "url": ""
-  },
-  {
-   "name": "STRK20",
-   "category": "Privacy",
-   "chains": [
-    "Starknet"
-   ],
-   "tvl": 1831701.0087521826,
-   "no_token": true,
-   "symbol": null,
-   "date": "2026-12-15T02:37:03+00:00",
-   "url": ""
-  },
-  {
-   "name": "Carbium xMM",
-   "category": "Dexs",
-   "chains": [
-    "Solana"
-   ],
-   "tvl": 0,
-   "no_token": true,
-   "symbol": null,
-   "date": "2026-12-15T02:32:44+00:00",
-   "url": ""
-  },
-  {
-   "name": "Spin Trading",
-   "category": "AI Agents",
-   "chains": [
-    "Robinhood Chain"
-   ],
-   "tvl": 393.8883225984958,
-   "no_token": false,
-   "symbol": "SPIN",
-   "date": "2026-12-15T02:19:53+00:00",
    "url": ""
   }
  ],
  "onchain": [
   {
    "chain": "solana",
-   "address": "GTb3AATcMYLAfipwJewez7TrMmVeYf333rv2Fhwfpump",
-   "description": "Phantom replied with six words: “name change to Zanthropic maybe?”",
-   "url": "https://dexscreener.com/solana/gtb3aatcmylafipwjewez7trmmveyf333rv2fhwfpump",
+   "address": "ETyBp8X1PBLhaia76UKAgobvDRY6MuBoqPdsatjbpump",
+   "description": "",
+   "url": "https://dexscreener.com/solana/etybp8x1pblhaia76ukagobvdry6muboqpdsatjbpump",
    "links": [
-    "https://www.zanthropic.site/",
-    "https://x.com/Zanthropic"
+    "https://x.com/JohnConnorPF/status/2135918566050341193"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump",
+   "description": "Everyone is asking what the Z stands for.\nWe sent the Z to the mint.",
+   "url": "https://dexscreener.com/solana/e8dnkm4bhmmjpmnmigykb5m93oebrku4hbhd9zafpump",
+   "links": [
+    "https://www.zolanac.site/",
+    "https://x.com/zolanaC_X"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "29stg6ieo5NDQh4jG5DLUSGWHHSePtLSJ9sysPEQcreb",
+   "description": "just a creb in a creb market.",
+   "url": "https://dexscreener.com/solana/29stg6ieo5ndqh4jg5dlusgwhhseptlsj9syspeqcreb",
+   "links": [
+    "https://creb.fun/",
+    "https://x.com/crebdotfun"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "9CRkwDJRhhDzh1fhfzJWL3zghPXFzMDDRTH2Tv5spump",
+   "description": "SPHINCS+ is a stateless hash-based signature scheme, which was submitted to the NIST post-quantum crypto project.",
+   "url": "https://dexscreener.com/solana/9crkwdjrhhdzh1fhfzjwl3zghpxfzmddrth2tv5spump",
+   "links": [
+    "https://github.com/sphincs/sphincsplus",
+    "https://x.com/0xsphincs?s=11"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "CHTngaAVaUFqkW73wVSiKX2mmiqx9g2AMbbGacWQpump",
+   "description": "",
+   "url": "https://dexscreener.com/solana/chtngaavaufqkw73wvsikx2mmiqx9g2ambbgacwqpump",
+   "links": [
+    "https://x.com/esotericpigeon/status/2135838614877602262?a=Zi75roCqvG1JdfaCRq4&s=20"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "ATa99z5zZxivkzsng6CwpiD9Rct6mhgdfEJEqqZ3pump",
+   "description": "",
+   "url": "https://dexscreener.com/solana/ata99z5zzxivkzsng6cwpid9rct6mhgdfejeqqz3pump",
+   "links": [
+    "https://itscomped.fun/",
+    "https://x.com/usecompedai"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "5wWXh7J4yvTkTeUcbd52ZY4797eaxebzodbsscidpump",
+   "description": "",
+   "url": "https://dexscreener.com/solana/5wwxh7j4yvtkteucbd52zy4797eaxebzodbsscidpump",
+   "links": [
+    "https://friend.com/",
+    "https://x.com/kuantkid/status/2135913917176041765"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump",
+   "description": "NOOT NOOT",
+   "url": "https://dexscreener.com/solana/7wqlrbhxdcjtshupe5zykwdwbm724qjwydnce4cppump",
+   "links": [
+    "https://pingu.cool/",
+    "https://x.com/PinguOnPump",
+    "https://t.me/addstickers/Pingloo_by_fStikBot"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "9GkAnhVPSVuW67G7if6yCftTGHvoRmdu2fmiR2wwpump",
+   "description": "The Pumpfun Multiplayer Crypto x AI Gaming  Engine on x402 Rails.",
+   "url": "https://dexscreener.com/solana/9gkanhvpsvuw67g7if6ycfttghvormdu2fmir2wwpump",
+   "links": [
+    "https://pumpengine.org/",
+    "https://x.com/pumpgameengine"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "BgERAUnLDqm96sJtpiHdYULSeLrszSpYunLGpjrXpump",
+   "description": "i might’ve found something\n\nNormies turning this character into different objects, templates and posting memes nonstop:\n\nThe amount of content coming out of thi",
+   "url": "https://dexscreener.com/solana/bgeraunldqm96sjtpihdyulselrszspyunlgpjrxpump",
+   "links": [
+    "https://x.com/kiwixbt/status/2135906171965808712"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "AEq7H6BXZDuWJ87RxREk4AKz9wxyDG4y2sfaXUcQpump",
+   "description": "Bridging biological intelligence and quantum computing",
+   "url": "https://dexscreener.com/solana/aeq7h6bxzduwj87rxrek4akz9wxydg4y2sfaxucqpump",
+   "links": [
+    "https://quortex.xyz/",
+    "https://x.com/QuortexLab"
    ]
   },
   {
    "chain": "robinhood",
-   "address": "0xbF480396bC8328802258dd0d852367f8b525a492",
-   "description": "zANT\n\nAnonymous Ant",
-   "url": "https://dexscreener.com/robinhood/0xbf480396bc8328802258dd0d852367f8b525a492",
+   "address": "0xb7aA9545BC68725e01200E86A32691Ec0c5F6bee",
+   "description": "Rudolph",
+   "url": "https://dexscreener.com/robinhood/0xb7aa9545bc68725e01200e86a32691ec0c5f6bee",
    "links": [
-    "https://x.com/WatcherGuru/status/2135479030787022946"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "HHnvuJNVQgjvumTBbNNwiZQhifHvM1hTmvJ91qmB6JYJ",
-   "description": "Launch coins with quantum signed pictures. The pixels are a post-quantum signature over the coin's own address, written into Zcash.",
-   "url": "https://dexscreener.com/solana/hhnvujnvqgjvumtbbnnwizqhifhvm1htmvj91qmb6jyj",
-   "links": [
-    "https://usezmemo.xyz",
-    "https://x.com/UsezMEMO"
-   ]
-  },
-  {
-   "chain": "robinhood",
-   "address": "0x35E16eF658038b9eb0251BB47c5269E89ec0E31c",
-   "description": "The prediction market on Robinhood Chain with 80% revenue split to holders.",
-   "url": "https://dexscreener.com/robinhood/0x35e16ef658038b9eb0251bb47c5269e89ec0e31c",
-   "links": [
-    "https://prophit.now/",
-    "https://x.com/prophitnow",
-    "https://t.me/prophitnow"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "HoJRTPVJT5piBm6zUBsJdtVR2eApcLqa5JRYQ1dVpump",
-   "description": "Nobody knows how many bags we hold. we don't either, we lost the receipt.",
-   "url": "https://dexscreener.com/solana/hojrtpvjt5pibm6zubsjdtvr2eapclqa5jryq1dvpump",
-   "links": [
-    "https://zecclassic.site",
-    "https://x.com/thezecclassic"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump",
-   "description": "An independent launchpad and ecosystem explorer that connects community tokens through shared liquidity pairs and traces their origins on Solana.",
-   "url": "https://dexscreener.com/solana/gbrutl3suqdybahd8qgjjw3cskuynkuh81hmenvcpump",
-   "links": [
-    "https://solanagenesis.io/",
-    "https://x.com/noahbrenowitz"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "H5XqmkxGAgMBVB2CQHn3u65RvqYexpBZz8QQLm6pump",
-   "description": "The last polar inu faces the endless winter beneath the northern lights. One dog, one storm, and a frozen world to explore.",
-   "url": "https://dexscreener.com/solana/h5xqmkxgagmbvb2cqhn3u65rvqyexpbzz8qqlm6pump",
-   "links": [
-    "https://lastpolarinu.lol",
-    "https://x.com/lastpolarinu"
+    "https://x.com/X/status/2135892843503976608"
    ]
   },
   {
    "chain": "ink",
-   "address": "0x33Fff28D963ecD1aF7BFcfFD271B688a137D46B8",
-   "description": "SENTRY is the native token of the Sentry launchpad on Ink.",
-   "url": "https://dexscreener.com/ink/0x33fff28d963ecd1af7bfcffd271b688a137d46b8",
+   "address": "0x33bd4905d53472C0dCcFBc0f04665537127E9250",
+   "description": "3% of every $HORNET swap goes to Ink Hornet NFT holders.",
+   "url": "https://dexscreener.com/ink/0x33bd4905d53472c0dccfbc0f04665537127e9250",
    "links": [
-    "https://sentry.trading",
-    "https://www.sentry.trading/guide",
-    "https://x.com/sentrylauncher"
+    "https://www.inkhornet.com/token",
+    "https://opensea.io/collection/ink-hornet",
+    "https://x.com/inkthehornet"
+   ]
+  },
+  {
+   "chain": "robinhood",
+   "address": "0xF0acaE3acF141Cc3EEEC29Bab695F2A161F55129",
+   "description": "Bro: Focus Timer & App Blocker\nADHD body double & study buddy",
+   "url": "https://dexscreener.com/robinhood/0xf0acae3acf141cc3eeec29bab695f2a161f55129",
+   "links": [
+    "https://apps.apple.com/us/app/bro-focus-timer-app-blocker/id6822811240",
+    "https://x.com/trybrocat"
    ]
   },
   {
    "chain": "solana",
-   "address": "GoC8yNZ5gyqCyC5QzkwDrW7DVS5TnZCQ5RBptLpyBAGS",
+   "address": "AVG9ki1G8PuEPXCerLUAfLoikxEH2k1vu2zAyVKjpump",
    "description": "",
-   "url": "https://dexscreener.com/solana/goc8ynz5gyqcyc5qzkwdrw7dvs5tnzcq5rbptlpybags",
+   "url": "https://dexscreener.com/solana/avg9ki1g8puepxcerluafloikxeh2k1vu2zayvkjpump",
    "links": [
-    "https://x.com/i/communities/1971717825149460590"
+    "https://vt.tiktok.com/ZS9aVj6CqCBCV-B1irn/",
+    "https://x.com/kiwixbt/status/2135906171965808712"
    ]
   },
   {
    "chain": "solana",
-   "address": "FeyC1kmxxz1frKvRqWV8NRRH17wnVs5TK8YDyKk4pump",
-   "description": "Step into Prize Night under the aurora, meet the costumed capsule squads, and see who takes the podium. A Christmas meme on Solana.",
-   "url": "https://dexscreener.com/solana/feyc1kmxxz1frkvrqwv8nrrh17wnvs5tk8ydykk4pump",
+   "address": "2oDo36eCTkvgseumFvaxhJJyLzMxbw49bhhNTxNsETCH",
+   "description": "Elligator 🐊 — the Bitcoin connection Elligator originated in a 2013 cryptography paper featuring the original hand-drawn alligator. \n\nIts successor ElligatorSwi",
+   "url": "https://dexscreener.com/solana/2odo36ectkvgseumfvaxhjjylzmxbw49bhhntxnsetch",
    "links": [
-    "https://pumpillions.lol",
-    "https://x.com/pumpillionssol"
+    "https://elligator.xyz/",
+    "https://x.com/ElligatorSwift"
    ]
   },
   {
    "chain": "solana",
-   "address": "9i552EbSW4LVx19MMzGYNBNdwpkmV5NiyjACKzcApump",
-   "description": "4Chan Zcash Yellow Pepe, paired to Zcash. Yellow represents the color of optimism. Hold Yellow Pepe, earn Zcash.",
-   "url": "https://dexscreener.com/solana/9i552ebsw4lvx19mmzgynbndwpkmv5niyjackzcapump",
+   "address": "5ax5qwZbhNnsfvR2HgaULJWssXjxUddfQitWy1tDpump",
+   "description": "CPU mining pools for Bitcoin Runes, solana tracks your work\nRunery switches Runes based on your estimated net sats per hour",
+   "url": "https://dexscreener.com/solana/5ax5qwzbhnnsfvr2hgauljwssxjxuddfqitwy1tdpump",
    "links": [
-    "https://x.com/i/communities/2016550424187195831"
+    "https://runery.network/",
+    "https://x.com/EtchyRunery"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "9DHDa352gxsKVkEXLRspWJnSjX3dQE2DLqVcZfcTA8wQ",
+   "description": "rudolph",
+   "url": "https://dexscreener.com/solana/9dhda352gxskvkexlrspwjnsjx3dqe2dlqvczfcta8wq",
+   "links": [
+    "https://x.com/X/status/2135892843503976608"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "56F6n6JazRvrMt81qjn6d8yDGBiV6rwsWhTMc2r7pump",
+   "description": "The ultimate buyback and burn flywheel, using the pairing mechanic to make every pair burn the supply of one coin: BurnBall. Every coin launched on BurnBall has",
+   "url": "https://dexscreener.com/solana/56f6n6jazrvrmt81qjn6d8ydgbiv6rwswhtmc2r7pump",
+   "links": [
+    "https://useburnball.xyz",
+    "https://x.com/Use_BurnBall"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "9FhuiaBi31Az11cML9dmSjevgTE69pZ7wC4xuoeMpump",
+   "description": "",
+   "url": "https://dexscreener.com/solana/9fhuiabi31az11cml9dmsjevgte69pz7wc4xuoempump",
+   "links": [
+    "https://holdvram.com/",
+    "https://x.com/holdvram"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "7iwQXUQiJXzFLjqTHbzvgpjnv9N2htdyr6GLnARupump",
+   "description": "",
+   "url": "https://dexscreener.com/solana/7iwqxuqijxzfljqthbzvgpjnv9n2htdyr6glnarupump",
+   "links": [
+    "https://vx16z.com/",
+    "https://x.com/Vx16zResearch"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "7gEDWVEaXFi9AtSeG7hZyUgESYG1DJXXtqJAFf4tpump",
+   "description": "",
+   "url": "https://dexscreener.com/solana/7gedwveaxfi9atseg7hzyugesyg1djxxtqjaff4tpump",
+   "links": [
+    "https://x.com/GrapesSolana",
+    "https://www.tiktok.com/@chibbs47?_r=1&_t=ZN-9CTsDz0amSE"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "7zC7z9F7GcBpZ8DaVvDLCrKKFQHsssPtpwvJysuhpump",
+   "description": "A snowball coin run by one equation. It buys every drop, burns every climb, and shows you its next move.",
+   "url": "https://dexscreener.com/solana/7zc7z9f7gcbpz8davvdlcrkkfqhsssptpwvjysuhpump",
+   "links": [
+    "https://userolltech.fun/",
+    "https://x.com/tryrollfun"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "G5TjFipsAw8PZCv9j2ud7hPzuugDcXdxXEXXwnxNpump",
+   "description": "shibu",
+   "url": "https://dexscreener.com/solana/g5tjfipsaw8pzcv9j2ud7hpzuugdcxdxxexxwnxnpump",
+   "links": [
+    "https://www.sec.gov/Archives/edgar/data/2064314/000121390026132459/ea0315159-10k_21shares.htm?utm_source=chatgpt.com#:~:text=other%20memecoins%2C%20like-,Shibu%20Inu,-%2C%20that%20have%20adopted",
+    "https://x.com/IshowFinence/status/2135897354305716556"
+   ]
+  },
+  {
+   "chain": "solana",
+   "address": "F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK",
+   "description": "",
+   "url": "https://dexscreener.com/solana/f8mgpdnore7bpgznuqpiztfascgpmyw1ywsiybevvqgk",
+   "links": [
+    "https://x.com/ClankerStonkOAI"
    ]
   },
   {
    "chain": "bsc",
-   "address": "0x1899F423ffA1b1E54672956aB9a520E2a5067777",
-   "description": "Building on BNB chain - Builder INU",
-   "url": "https://dexscreener.com/bsc/0x1899f423ffa1b1e54672956ab9a520e2a5067777",
+   "address": "0x60175e49155720c9bB229fdf366Bd73fadca7777",
+   "description": "",
+   "url": "https://dexscreener.com/bsc/0x60175e49155720c9bb229fdf366bd73fadca7777",
    "links": [
-    "https://x.com/builderinubnb"
-   ]
-  },
-  {
-   "chain": "robinhood",
-   "address": "0x34Cc5B138999d2E55B120F9A1e259d9aC993F768",
-   "description": "Exploring wearable Robotics, embodied intelligence and human augmentation. Practical Al + hardware for the real world.",
-   "url": "https://dexscreener.com/robinhood/0x34cc5b138999d2e55b120f9a1e259d9ac993f768",
-   "links": [
-    "https://www.youtube.com/watch?v=WOUjWM4hIko",
-    "https://x.com/WetourRobinhood"
-   ]
-  },
-  {
-   "chain": "ethereum",
-   "address": "0x2184b0d51b7388852b25d20475807e9da21316Cd",
-   "description": "rikowakomama @chibawan_info  has just welcomed our adorable Fuku-chan into foster care!\n\nAnd guess what? Kabosumama herself commented: “I’m VERY interested! ❤️”",
-   "url": "https://dexscreener.com/ethereum/0x2184b0d51b7388852b25d20475807e9da21316cd",
-   "links": [
-    "https://x.com/FukuchanETH",
-    "https://t.me/fukuchaneth"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "86aw9n2H8AfxCuAu3jFpTyZxBCRWsvgYtXXbAoyqLEMM",
-   "description": "Fees pay an open-weights AI to write Lean proofs for Left to Solve. Public ledger of every dollar of compute.",
-   "url": "https://dexscreener.com/solana/86aw9n2h8afxcuau3jfptyzxbcrwsvgytxxbaoyqlemm",
-   "links": [
-    "https://lemma.bot/",
-    "https://x.com/LEMMAbot"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "Fx9d55Xk1wAsCxxhLKFkTrQThAnt3rg7fkRqSXHgpump",
-   "description": "Santa in panda pajamas and a banana bandana drinking a fanta",
-   "url": "https://dexscreener.com/solana/fx9d55xk1wascxxhlkfktrqthant3rg7fkrqsxhgpump",
-   "links": [
-    "https://santainpandapajamasandabananabandanadrinkingafanta.com/",
-    "https://t.me/santainpandapajamasa",
-    "https://x.com/SIPPAABBDAF"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "42MPyfK7micdr7ERoey8EXkdhywysHZ5FPEsxWrhpump",
-   "description": "$ZOEL - The ZEC Pepe",
-   "url": "https://dexscreener.com/solana/42mpyfk7micdr7eroey8exkdhywyshz5fpesxwrhpump",
-   "links": [
-    "https://x.com/zoelpepe?s=11"
+    "https://x.com/DoingNothingBSC"
    ]
   },
   {
    "chain": "ink",
-   "address": "0xd274F0C82842e8115D61D873Cbe9e1797fa615D0",
-   "description": "Ragnar is the big white watchdog of Ink. Inspired by a real Great Pyrenees, he brings the Flock together around an AI-operated, read-only toolkit for exploring ",
-   "url": "https://dexscreener.com/ink/0xd274f0c82842e8115d61d873cbe9e1797fa615d0",
+   "address": "0x3D4ACf666C0F6b4a2D1Cc1b3E63375AB4Bc52138",
+   "description": "Christmas is about giving, so $INKMAS gives.\n\nMeet the octopus with eight arms and one job: handing out gifts. 100% of the fees $INKMAS generates go back to its",
+   "url": "https://dexscreener.com/ink/0x3d4acf666c0f6b4a2d1cc1b3e63375ab4bc52138",
    "links": [
-    "https://ragnar.ink/",
-    "https://x.com/RagnarOfInk"
+    "http://inkmas.fun/",
+    "https://x.com/inkmas_?s=11"
    ]
   },
   {
    "chain": "solana",
-   "address": "AjoikbeSLg9Eag2MhRiQGe4n93Tm1Gf7cXrUwy6ATCvs",
-   "description": "anonymous inu",
-   "url": "https://dexscreener.com/solana/ajoikbeslg9eag2mhriqge4n93tm1gf7cxruwy6atcvs",
+   "address": "SLikDLuE69BG8ybRLQ6fZDwptkJX8evKqJ7F7dFmeta",
+   "description": "Ownership coin: rental photo booths with AI edits",
+   "url": "https://dexscreener.com/solana/slikdlue69bg8ybrlq6fzdwptkjx8evkqj7f7dfmeta",
    "links": [
-    "https://zinustonk.fun/",
-    "https://x.com/zINUstonk"
+    "https://slikai.me/",
+    "https://x.com/slikaime"
    ]
   },
   {
    "chain": "solana",
-   "address": "4UjdmaEgujRqbBB2DUfTWwR3xfm3s1VU79uWZK8R5P2p",
+   "address": "2ZdKQhiUjA3oT1d1C8WmsENdfor7k4faPtf2T3SFpump",
    "description": "",
-   "url": "https://dexscreener.com/solana/4ujdmaegujrqbbb2duftwwr3xfm3s1vu79uwzk8r5p2p",
+   "url": "https://dexscreener.com/solana/2zdkqhiuja3ot1d1c8wmsendfor7k4faptf2t3sfpump",
    "links": [
-    "https://crowbar.run",
-    "https://crowbar.run/docs",
-    "https://x.com/usecrowbar"
+    "https://apps.apple.com/us/app/bro-focus-timer-app-blocker/id6822811240",
+    "https://x.com/i/communities/1939412066269376999"
    ]
   },
   {
-   "chain": "solana",
-   "address": "F2waa4xVt4djKCX6awfytoakmgXbxMTT5AZTvti3ZEC",
+   "chain": "bsc",
+   "address": "0xffB2772533008312Dc0Bd42ACc382Cf494e07777",
    "description": "",
-   "url": "https://dexscreener.com/solana/f2waa4xvt4djkcx6awfytoakmgxbxmtt5aztvti3zec",
+   "url": "https://dexscreener.com/bsc/0xffb2772533008312dc0bd42acc382cf494e07777",
    "links": [
-    "https://www.zball.fun/",
-    "https://x.com/zballfun"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "4zC194quSZcZWvZaifjngHYGPHa1fSkLk5DAB1ekpump",
-   "description": "Trade the rise and fall of public interest in people, brands and trends.",
-   "url": "https://dexscreener.com/solana/4zc194quszczwvzaifjnghygpha1fsklk5dab1ekpump",
-   "links": [
-    "https://attentio.net/",
-    "https://x.com/attentioapp"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "HBbdQbXMUX457E1C36jLJYqGoVXtJpFisKqExQJcE9to",
-   "description": "Zebra is the main narrative for Zcash. \n\nIt is the mascot of the Zcash Foundation, and the main full node is also named Zebra. \n\nThe node puts a zebra emoji in ",
-   "url": "https://dexscreener.com/solana/hbbdqbxmux457e1c36jljyqgovxtjpfiskqexqjce9to",
-   "links": [
-    "https://github.com/ZcashFoundation/zebra/tree/e654d548876367c3dbb0b570c00058b462835035",
-    "https://x.com/zeczebra"
-   ]
-  },
-  {
-   "chain": "ethereum",
-   "address": "0x02C227bE6593Eb83709284A1A04B9cE101eddd04",
-   "description": "Launch with Monero, clean your funds.",
-   "url": "https://dexscreener.com/ethereum/0x02c227be6593eb83709284a1a04b9ce101eddd04",
-   "links": [
-    "https://clean.cash",
-    "https://x.com/cleandotcash"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump",
-   "description": "Everyone is asking what the Z stands for.\nWe sent the Z to the mint.",
-   "url": "https://dexscreener.com/solana/9kkg62fquwwki7zwemhvuepfuzhmltd1vxjguv16pump",
-   "links": [
-    "https://www.zolanaclassic.online/",
-    "https://x.com/zolana_C"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "2KMKKTqXuaM2tQktwvBDiR2CFkAp8PatNVP6qhiBknot",
-   "description": "Launch a coin on six chains from one wallet. One launch, one coin, every chain",
-   "url": "https://dexscreener.com/solana/2kmkktqxuam2tqktwvbdir2cfkap8patnvp6qhibknot",
-   "links": [
-    "https://knotpad.dev/",
-    "https://x.com/KNOTPADdev"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "FyEFjpG9qWW4Nhc2hvycRnFuVt3RgtL4AzHJYboWS2oF",
-   "description": "",
-   "url": "https://dexscreener.com/solana/fyefjpg9qww4nhc2hvycrnfuvt3rgtl4azhjybows2of",
-   "links": [
-    "https://x.com/ZatoshiZat"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "5vdz3Mp9i9ruapUoPmz4Nq7gmHQny4PAZexSZjppump",
-   "description": "Santahat Reserve runs agents to gather the biggest collection of 2002 Santa hats in RuneScape",
-   "url": "https://dexscreener.com/solana/5vdz3mp9i9ruapuopmz4nq7gmhqny4pazexszjppump",
-   "links": [
-    "https://www.santahat.world/",
-    "https://x.com/santahatworld"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "7Ha1YRDEfUUPYN4LMUn4ASLizU9p1GpQurokibVapump",
-   "description": "Cross-chain token launch protocol for Starknet and Solana. Post-quantum infrastructure with STRK-native fee settlement.",
-   "url": "https://dexscreener.com/solana/7ha1yrdefuupyn4lmun4aslizu9p1gpqurokibvapump",
-   "links": [
-    "https://zkgraph.xyz",
-    "https://x.com/ZKGraph"
-   ]
-  },
-  {
-   "chain": "solana",
-   "address": "DYyD2wTxg79BKvPBiAxvHnbnZCTyE4eEmZEF1dpqXodS",
-   "description": "QTC",
-   "url": "https://dexscreener.com/solana/dyyd2wtxg79bkvpbiaxvhnbnzctye4eemzef1dpqxods",
-   "links": [
-    "https://huggingface.co/datasets/Anthropic/alignment-faking-rl/blob/main/encrypted_transcripts/Reward_Hack_Sonnet-Baseline_2.parquet",
-    "https://x.com/Lorekeeper_12/status/2135525942567256418"
+    "https://x.com/SpaceXCoinGG"
    ]
   }
  ]
